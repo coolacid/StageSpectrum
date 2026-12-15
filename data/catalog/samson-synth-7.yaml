@@ -1,0 +1,752 @@
+schema_version: 1
+id: samson.synth-7
+manufacturer: Samson
+model: Synth 7
+purposes:
+  - mic
+band_class: UHF
+source_notes: "Channel tables and frequency ranges transcribed from Samson Synth 7 Owner's Manual, pp. 18–19: https://www.presence.qc.ca/Content/Images/uploaded/Samson_manuel_SynthSeven.pdf. The manual prints band I as 518–547 MHz, but its channel table lists five frequencies from 547.050 to 547.800 MHz. The catalog upper limit is extended to 547.800 MHz to include these published presets; the manual discrepancy remains unresolved. The manual marks band F* not for use in the USA and Canada; this manufacturer warning is not a government restriction. Provisional occupied bandwidth default: 200 kHz."
+channel_programming:
+  receiver_steps:
+    - From the UR7 main menu, open Group & Channel and select a group; select a channel manually or run Group Scan to choose a clear channel in that group.
+    - For multiple Synth 7 systems, Samson recommends assigning each receiver to the same group to maximize compatible channels. Leave each already paired transmitter on and locked while scanning for the next channel.
+  transmitter_steps:
+    - UH7 and UB7 transmitters have no separate channel-selection procedure; the UR7 sets their group and channel by IR Set.
+  synchronization_direction: receiver_to_transmitter
+  synchronization_steps:
+    - On the UR7, select IR Set and point the transmitter IR window toward the receiver from about 15–30 cm (6–12 in) away.
+    - The UH7 IR window is inside its battery compartment; the UB7 IR window is next to its display.
+  source_url: https://www.presence.qc.ca/Content/Images/uploaded/Samson_manuel_SynthSeven.pdf
+frequency_bands:
+  - code: "C"
+    ranges_mhz:
+      - [638.0, 668.0]
+    channel_sets:
+      - set_type: group
+        code: "A"
+        label: Group A
+        channels:
+          - code: "1"
+            frequency_mhz: 638.000
+          - code: "2"
+            frequency_mhz: 640.525
+          - code: "3"
+            frequency_mhz: 643.150
+          - code: "4"
+            frequency_mhz: 645.875
+          - code: "5"
+            frequency_mhz: 648.700
+          - code: "6"
+            frequency_mhz: 651.650
+          - code: "7"
+            frequency_mhz: 654.725
+          - code: "8"
+            frequency_mhz: 657.925
+          - code: "9"
+            frequency_mhz: 661.250
+          - code: "10"
+            frequency_mhz: 664.700
+      - set_type: group
+        code: "B"
+        label: Group B
+        channels:
+          - code: "1"
+            frequency_mhz: 638.200
+          - code: "2"
+            frequency_mhz: 640.725
+          - code: "3"
+            frequency_mhz: 643.350
+          - code: "4"
+            frequency_mhz: 646.075
+          - code: "5"
+            frequency_mhz: 648.900
+          - code: "6"
+            frequency_mhz: 651.850
+          - code: "7"
+            frequency_mhz: 654.925
+          - code: "8"
+            frequency_mhz: 658.125
+          - code: "9"
+            frequency_mhz: 661.450
+          - code: "10"
+            frequency_mhz: 664.900
+      - set_type: group
+        code: "C’"
+        label: Group C’
+        channels:
+          - code: "1"
+            frequency_mhz: 638.225
+          - code: "2"
+            frequency_mhz: 640.750
+          - code: "3"
+            frequency_mhz: 643.375
+          - code: "4"
+            frequency_mhz: 646.100
+          - code: "5"
+            frequency_mhz: 648.925
+          - code: "6"
+            frequency_mhz: 651.875
+          - code: "7"
+            frequency_mhz: 654.950
+          - code: "8"
+            frequency_mhz: 658.150
+          - code: "9"
+            frequency_mhz: 661.475
+          - code: "10"
+            frequency_mhz: 664.925
+      - set_type: group
+        code: "D"
+        label: Group D
+        channels:
+          - code: "1"
+            frequency_mhz: 638.300
+          - code: "2"
+            frequency_mhz: 640.825
+          - code: "3"
+            frequency_mhz: 643.450
+          - code: "4"
+            frequency_mhz: 646.175
+          - code: "5"
+            frequency_mhz: 649.000
+          - code: "6"
+            frequency_mhz: 651.950
+          - code: "7"
+            frequency_mhz: 655.025
+          - code: "8"
+            frequency_mhz: 658.225
+          - code: "9"
+            frequency_mhz: 661.550
+          - code: "10"
+            frequency_mhz: 665.000
+      - set_type: group
+        code: "E"
+        label: Group E
+        channels:
+          - code: "1"
+            frequency_mhz: 638.425
+          - code: "2"
+            frequency_mhz: 640.950
+          - code: "3"
+            frequency_mhz: 643.575
+          - code: "4"
+            frequency_mhz: 646.300
+          - code: "5"
+            frequency_mhz: 649.125
+          - code: "6"
+            frequency_mhz: 652.075
+          - code: "7"
+            frequency_mhz: 655.150
+          - code: "8"
+            frequency_mhz: 658.350
+          - code: "9"
+            frequency_mhz: 661.675
+          - code: "10"
+            frequency_mhz: 665.125
+      - set_type: group
+        code: "F"
+        label: Group F
+        channels:
+          - code: "1"
+            frequency_mhz: 638.950
+          - code: "2"
+            frequency_mhz: 641.475
+          - code: "3"
+            frequency_mhz: 644.100
+          - code: "4"
+            frequency_mhz: 646.825
+          - code: "5"
+            frequency_mhz: 649.650
+          - code: "6"
+            frequency_mhz: 652.600
+          - code: "7"
+            frequency_mhz: 655.675
+          - code: "8"
+            frequency_mhz: 658.875
+          - code: "9"
+            frequency_mhz: 662.200
+          - code: "10"
+            frequency_mhz: 665.650
+      - set_type: group
+        code: "G"
+        label: Group G
+        channels:
+          - code: "1"
+            frequency_mhz: 639.000
+          - code: "2"
+            frequency_mhz: 641.525
+          - code: "3"
+            frequency_mhz: 644.150
+          - code: "4"
+            frequency_mhz: 646.875
+          - code: "5"
+            frequency_mhz: 649.700
+          - code: "6"
+            frequency_mhz: 652.650
+          - code: "7"
+            frequency_mhz: 655.725
+          - code: "8"
+            frequency_mhz: 658.925
+          - code: "9"
+            frequency_mhz: 662.250
+          - code: "10"
+            frequency_mhz: 665.700
+      - set_type: group
+        code: "H"
+        label: Group H
+        channels:
+          - code: "1"
+            frequency_mhz: 639.200
+          - code: "2"
+            frequency_mhz: 641.725
+          - code: "3"
+            frequency_mhz: 644.350
+          - code: "4"
+            frequency_mhz: 647.075
+          - code: "5"
+            frequency_mhz: 649.900
+          - code: "6"
+            frequency_mhz: 652.850
+          - code: "7"
+            frequency_mhz: 655.925
+          - code: "8"
+            frequency_mhz: 659.125
+          - code: "9"
+            frequency_mhz: 662.450
+          - code: "10"
+            frequency_mhz: 665.900
+      - set_type: group
+        code: "I"
+        label: Group I
+        channels:
+          - code: "1"
+            frequency_mhz: 639.225
+          - code: "2"
+            frequency_mhz: 641.750
+          - code: "3"
+            frequency_mhz: 644.375
+          - code: "4"
+            frequency_mhz: 647.100
+          - code: "5"
+            frequency_mhz: 649.925
+          - code: "6"
+            frequency_mhz: 652.875
+          - code: "7"
+            frequency_mhz: 655.950
+          - code: "8"
+            frequency_mhz: 659.150
+          - code: "9"
+            frequency_mhz: 662.475
+          - code: "10"
+            frequency_mhz: 665.925
+      - set_type: group
+        code: "J"
+        label: Group J
+        channels:
+          - code: "1"
+            frequency_mhz: 639.300
+          - code: "2"
+            frequency_mhz: 641.825
+          - code: "3"
+            frequency_mhz: 644.450
+          - code: "4"
+            frequency_mhz: 647.175
+          - code: "5"
+            frequency_mhz: 650.000
+          - code: "6"
+            frequency_mhz: 652.950
+          - code: "7"
+            frequency_mhz: 656.025
+          - code: "8"
+            frequency_mhz: 659.225
+          - code: "9"
+            frequency_mhz: 662.550
+          - code: "10"
+            frequency_mhz: 666.000
+  - code: "I"
+    ranges_mhz:
+      - [518.0, 547.8]
+    channel_sets:
+      - set_type: group
+        code: "A"
+        label: Group A
+        channels:
+          - code: "1"
+            frequency_mhz: 518.000
+          - code: "2"
+            frequency_mhz: 521.025
+          - code: "3"
+            frequency_mhz: 524.100
+          - code: "4"
+            frequency_mhz: 527.225
+          - code: "5"
+            frequency_mhz: 530.400
+          - code: "6"
+            frequency_mhz: 533.600
+          - code: "7"
+            frequency_mhz: 536.850
+          - code: "8"
+            frequency_mhz: 540.150
+          - code: "9"
+            frequency_mhz: 543.475
+          - code: "10"
+            frequency_mhz: 546.850
+      - set_type: group
+        code: "B"
+        label: Group B
+        channels:
+          - code: "1"
+            frequency_mhz: 518.200
+          - code: "2"
+            frequency_mhz: 521.225
+          - code: "3"
+            frequency_mhz: 524.300
+          - code: "4"
+            frequency_mhz: 527.425
+          - code: "5"
+            frequency_mhz: 530.600
+          - code: "6"
+            frequency_mhz: 533.800
+          - code: "7"
+            frequency_mhz: 537.050
+          - code: "8"
+            frequency_mhz: 540.350
+          - code: "9"
+            frequency_mhz: 543.675
+          - code: "10"
+            frequency_mhz: 547.050
+      - set_type: group
+        code: "C’"
+        label: Group C’
+        channels:
+          - code: "1"
+            frequency_mhz: 518.225
+          - code: "2"
+            frequency_mhz: 521.250
+          - code: "3"
+            frequency_mhz: 524.325
+          - code: "4"
+            frequency_mhz: 527.450
+          - code: "5"
+            frequency_mhz: 530.625
+          - code: "6"
+            frequency_mhz: 533.825
+          - code: "7"
+            frequency_mhz: 537.075
+          - code: "8"
+            frequency_mhz: 540.375
+          - code: "9"
+            frequency_mhz: 543.700
+          - code: "10"
+            frequency_mhz: 547.075
+      - set_type: group
+        code: "D"
+        label: Group D
+        channels:
+          - code: "1"
+            frequency_mhz: 518.300
+          - code: "2"
+            frequency_mhz: 521.325
+          - code: "3"
+            frequency_mhz: 524.400
+          - code: "4"
+            frequency_mhz: 527.525
+          - code: "5"
+            frequency_mhz: 530.700
+          - code: "6"
+            frequency_mhz: 533.900
+          - code: "7"
+            frequency_mhz: 537.150
+          - code: "8"
+            frequency_mhz: 540.450
+          - code: "9"
+            frequency_mhz: 543.775
+          - code: "10"
+            frequency_mhz: 547.150
+      - set_type: group
+        code: "E"
+        label: Group E
+        channels:
+          - code: "1"
+            frequency_mhz: 518.425
+          - code: "2"
+            frequency_mhz: 521.450
+          - code: "3"
+            frequency_mhz: 524.525
+          - code: "4"
+            frequency_mhz: 527.650
+          - code: "5"
+            frequency_mhz: 530.825
+          - code: "6"
+            frequency_mhz: 534.025
+          - code: "7"
+            frequency_mhz: 537.275
+          - code: "8"
+            frequency_mhz: 540.575
+          - code: "9"
+            frequency_mhz: 543.900
+          - code: "10"
+            frequency_mhz: 547.275
+      - set_type: group
+        code: "F"
+        label: Group F
+        channels:
+          - code: "1"
+            frequency_mhz: 518.950
+          - code: "2"
+            frequency_mhz: 521.975
+          - code: "3"
+            frequency_mhz: 525.050
+          - code: "4"
+            frequency_mhz: 528.175
+          - code: "5"
+            frequency_mhz: 531.350
+          - code: "6"
+            frequency_mhz: 534.550
+          - code: "7"
+            frequency_mhz: 537.800
+          - code: "8"
+            frequency_mhz: 541.100
+          - code: "9"
+            frequency_mhz: 544.425
+          - code: "10"
+            frequency_mhz: 547.800
+      - set_type: group
+        code: "G"
+        label: Group G
+        channels:
+          - code: "1"
+            frequency_mhz: 520.000
+          - code: "2"
+            frequency_mhz: 522.775
+          - code: "3"
+            frequency_mhz: 525.600
+          - code: "4"
+            frequency_mhz: 528.475
+          - code: "5"
+            frequency_mhz: 531.400
+          - code: "6"
+            frequency_mhz: 534.350
+          - code: "7"
+            frequency_mhz: 537.350
+          - code: "8"
+            frequency_mhz: 540.400
+          - code: "9"
+            frequency_mhz: 543.475
+          - code: "10"
+            frequency_mhz: 546.600
+      - set_type: group
+        code: "H"
+        label: Group H
+        channels:
+          - code: "1"
+            frequency_mhz: 520.200
+          - code: "2"
+            frequency_mhz: 522.975
+          - code: "3"
+            frequency_mhz: 525.800
+          - code: "4"
+            frequency_mhz: 528.675
+          - code: "5"
+            frequency_mhz: 531.600
+          - code: "6"
+            frequency_mhz: 534.550
+          - code: "7"
+            frequency_mhz: 537.550
+          - code: "8"
+            frequency_mhz: 540.600
+          - code: "9"
+            frequency_mhz: 543.675
+          - code: "10"
+            frequency_mhz: 546.800
+      - set_type: group
+        code: "I"
+        label: Group I
+        channels:
+          - code: "1"
+            frequency_mhz: 520.225
+          - code: "2"
+            frequency_mhz: 523.000
+          - code: "3"
+            frequency_mhz: 525.825
+          - code: "4"
+            frequency_mhz: 528.700
+          - code: "5"
+            frequency_mhz: 531.625
+          - code: "6"
+            frequency_mhz: 534.575
+          - code: "7"
+            frequency_mhz: 537.575
+          - code: "8"
+            frequency_mhz: 540.625
+          - code: "9"
+            frequency_mhz: 543.700
+          - code: "10"
+            frequency_mhz: 546.825
+      - set_type: group
+        code: "J"
+        label: Group J
+        channels:
+          - code: "1"
+            frequency_mhz: 520.300
+          - code: "2"
+            frequency_mhz: 523.075
+          - code: "3"
+            frequency_mhz: 525.900
+          - code: "4"
+            frequency_mhz: 528.775
+          - code: "5"
+            frequency_mhz: 531.700
+          - code: "6"
+            frequency_mhz: 534.650
+          - code: "7"
+            frequency_mhz: 537.650
+          - code: "8"
+            frequency_mhz: 540.700
+          - code: "9"
+            frequency_mhz: 543.775
+          - code: "10"
+            frequency_mhz: 546.900
+  - code: "F*"
+    ranges_mhz:
+      - [606.0, 634.0]
+    channel_sets:
+      - set_type: group
+        code: "A"
+        label: Group A
+        channels:
+          - code: "1"
+            frequency_mhz: 606.000
+          - code: "2"
+            frequency_mhz: 608.525
+          - code: "3"
+            frequency_mhz: 611.150
+          - code: "4"
+            frequency_mhz: 613.875
+          - code: "5"
+            frequency_mhz: 616.700
+          - code: "6"
+            frequency_mhz: 619.650
+          - code: "7"
+            frequency_mhz: 622.725
+          - code: "8"
+            frequency_mhz: 625.925
+          - code: "9"
+            frequency_mhz: 629.250
+          - code: "10"
+            frequency_mhz: 632.700
+      - set_type: group
+        code: "B"
+        label: Group B
+        channels:
+          - code: "1"
+            frequency_mhz: 606.200
+          - code: "2"
+            frequency_mhz: 608.725
+          - code: "3"
+            frequency_mhz: 611.350
+          - code: "4"
+            frequency_mhz: 614.075
+          - code: "5"
+            frequency_mhz: 616.900
+          - code: "6"
+            frequency_mhz: 619.850
+          - code: "7"
+            frequency_mhz: 622.925
+          - code: "8"
+            frequency_mhz: 626.125
+          - code: "9"
+            frequency_mhz: 629.450
+          - code: "10"
+            frequency_mhz: 632.900
+      - set_type: group
+        code: "C’"
+        label: Group C’
+        channels:
+          - code: "1"
+            frequency_mhz: 606.225
+          - code: "2"
+            frequency_mhz: 608.750
+          - code: "3"
+            frequency_mhz: 611.375
+          - code: "4"
+            frequency_mhz: 614.100
+          - code: "5"
+            frequency_mhz: 616.925
+          - code: "6"
+            frequency_mhz: 619.875
+          - code: "7"
+            frequency_mhz: 622.950
+          - code: "8"
+            frequency_mhz: 626.150
+          - code: "9"
+            frequency_mhz: 629.475
+          - code: "10"
+            frequency_mhz: 632.925
+      - set_type: group
+        code: "D"
+        label: Group D
+        channels:
+          - code: "1"
+            frequency_mhz: 606.300
+          - code: "2"
+            frequency_mhz: 608.825
+          - code: "3"
+            frequency_mhz: 611.450
+          - code: "4"
+            frequency_mhz: 614.175
+          - code: "5"
+            frequency_mhz: 617.000
+          - code: "6"
+            frequency_mhz: 619.950
+          - code: "7"
+            frequency_mhz: 623.025
+          - code: "8"
+            frequency_mhz: 626.225
+          - code: "9"
+            frequency_mhz: 629.550
+          - code: "10"
+            frequency_mhz: 633.000
+      - set_type: group
+        code: "E"
+        label: Group E
+        channels:
+          - code: "1"
+            frequency_mhz: 606.425
+          - code: "2"
+            frequency_mhz: 608.950
+          - code: "3"
+            frequency_mhz: 611.575
+          - code: "4"
+            frequency_mhz: 614.300
+          - code: "5"
+            frequency_mhz: 617.125
+          - code: "6"
+            frequency_mhz: 620.075
+          - code: "7"
+            frequency_mhz: 623.150
+          - code: "8"
+            frequency_mhz: 626.350
+          - code: "9"
+            frequency_mhz: 629.675
+          - code: "10"
+            frequency_mhz: 633.125
+      - set_type: group
+        code: "F"
+        label: Group F
+        channels:
+          - code: "1"
+            frequency_mhz: 606.950
+          - code: "2"
+            frequency_mhz: 609.475
+          - code: "3"
+            frequency_mhz: 612.100
+          - code: "4"
+            frequency_mhz: 614.825
+          - code: "5"
+            frequency_mhz: 617.650
+          - code: "6"
+            frequency_mhz: 620.600
+          - code: "7"
+            frequency_mhz: 623.675
+          - code: "8"
+            frequency_mhz: 626.875
+          - code: "9"
+            frequency_mhz: 630.200
+          - code: "10"
+            frequency_mhz: 633.650
+      - set_type: group
+        code: "G"
+        label: Group G
+        channels:
+          - code: "1"
+            frequency_mhz: 607.000
+          - code: "2"
+            frequency_mhz: 609.525
+          - code: "3"
+            frequency_mhz: 612.150
+          - code: "4"
+            frequency_mhz: 614.875
+          - code: "5"
+            frequency_mhz: 617.700
+          - code: "6"
+            frequency_mhz: 620.650
+          - code: "7"
+            frequency_mhz: 623.725
+          - code: "8"
+            frequency_mhz: 626.925
+          - code: "9"
+            frequency_mhz: 630.250
+          - code: "10"
+            frequency_mhz: 633.700
+      - set_type: group
+        code: "H"
+        label: Group H
+        channels:
+          - code: "1"
+            frequency_mhz: 607.200
+          - code: "2"
+            frequency_mhz: 609.725
+          - code: "3"
+            frequency_mhz: 612.350
+          - code: "4"
+            frequency_mhz: 615.075
+          - code: "5"
+            frequency_mhz: 617.900
+          - code: "6"
+            frequency_mhz: 620.850
+          - code: "7"
+            frequency_mhz: 623.925
+          - code: "8"
+            frequency_mhz: 627.125
+          - code: "9"
+            frequency_mhz: 630.450
+          - code: "10"
+            frequency_mhz: 633.900
+      - set_type: group
+        code: "I"
+        label: Group I
+        channels:
+          - code: "1"
+            frequency_mhz: 607.225
+          - code: "2"
+            frequency_mhz: 609.750
+          - code: "3"
+            frequency_mhz: 612.375
+          - code: "4"
+            frequency_mhz: 615.100
+          - code: "5"
+            frequency_mhz: 617.925
+          - code: "6"
+            frequency_mhz: 620.875
+          - code: "7"
+            frequency_mhz: 623.950
+          - code: "8"
+            frequency_mhz: 627.150
+          - code: "9"
+            frequency_mhz: 630.475
+          - code: "10"
+            frequency_mhz: 633.925
+      - set_type: group
+        code: "J"
+        label: Group J
+        channels:
+          - code: "1"
+            frequency_mhz: 607.300
+          - code: "2"
+            frequency_mhz: 609.825
+          - code: "3"
+            frequency_mhz: 612.450
+          - code: "4"
+            frequency_mhz: 615.175
+          - code: "5"
+            frequency_mhz: 618.000
+          - code: "6"
+            frequency_mhz: 620.950
+          - code: "7"
+            frequency_mhz: 624.025
+          - code: "8"
+            frequency_mhz: 627.225
+          - code: "9"
+            frequency_mhz: 630.550
+          - code: "10"
+            frequency_mhz: 634.000

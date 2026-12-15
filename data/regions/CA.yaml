@@ -1,0 +1,23 @@
+country_code: CA
+country_name: Canada
+coverage_note: >-
+  Initial national restrictions only. Local TV-channel availability, licensing,
+  protected services, power limits, and other frequency-specific conditions are
+  not yet represented. Use current ISED rules and local coordination before operation.
+rules:
+  - id: ca.600mhz-mobile-services
+    label: 600 MHz mobile service spectrum
+    note: Wireless microphone operation is prohibited in the 617–652 MHz and 663–698 MHz mobile service bands.
+    ranges_mhz:
+      -   - 617
+          - 652
+      -   - 663
+          - 698
+    source_url: https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/learn-more/key-documents/spectrum-advisory-bulletins-sab/sab-003-17-low-power-radio-apparatus-including-wireless-microphones-band-614-698-mhz
+  - id: ca.channel-37
+    label: Television channel 37
+    note: Channel 37 is not available for wireless microphone operation.
+    ranges_mhz:
+      -   - 608
+          - 614
+    source_url: https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/learn-more/key-documents/procedures/client-procedures-circulars-cpc/cpc-2-1-28-voluntary-licensing-licence-exempt-wireless-microphones-tv-bands

@@ -1,0 +1,35 @@
+# Glossary
+
+- **RF coordination**: Planning and monitoring radio-frequency use so wireless audio systems and other relevant RF signals can coexist at an event.
+- **RF item**: A described source or user of radio-frequency energy that matters to coordination. Examples include wireless audio equipment and broadcast television transmissions.
+- **Background RF item**: A non-wireless-system RF source added to a show as a known frequency presence, such as a two-way radio or Wi-Fi system.
+- **RF item ID**: A stable identifier for an RF item definition, used to connect inventories and show projects to that item.
+- **Wireless system assignment**: One deployed wireless audio channel, identified by RF item ID, frequency-band code, optional channel-set type/code, channel code or manual frequency, and optional paired-path code.
+- **Frequency band code**: The manufacturer's code for a product's RF tuning variant, such as G50, H8, or H. It identifies the product's supported RF range and is distinct from the broad VHF/UHF classification.
+- **Frequency band range**: One contiguous interval supported by a frequency-band code. A frequency band may contain multiple disjoint ranges.
+- **Channel plan**: A manufacturer's organization of selectable frequencies within a frequency band, including any group, bank, and channel labels.
+- **Channel set**: A named subset of a channel plan, such as a compatibility group or frequency bank. Its vendor label and purpose are preserved rather than assuming every set has the same behavior.
+- **Compatibility group**: A vendor-defined channel set whose listed frequencies are intended to operate together under the vendor's stated conditions. A group code is meaningful only in its product and frequency-band context.
+- **Frequency bank**: A vendor-defined preset set of channels. Some manufacturers state that the presets in a bank are coordinated or intermodulation-compatible.
+- **Channel**: A manufacturer-defined channel code within a channel plan or channel set, with an associated operating frequency.
+- **Paired channel path**: A frequency variant such as A or B in a manufacturer's paired channel plan. It is distinct from antenna diversity ports and from separate tuners in a dual receiver.
+- **Receiver channel**: An independently tuned RF tuner in a physical receiver. Each receiver channel carries its own wireless system assignment.
+- **Frequency block**: A manufacturer-defined tuning subdivision, such as a Lectrosonics block. It is recorded separately from a product's frequency-band code and channel plan.
+- **Frequency range**: The lower and upper frequencies an RF item uses or supports. The range can differ by manufacturer, model, and frequency-band code.
+- **Tunable range**: A frequency range a wireless system can tune across, with its supported frequency step and occupied-bandwidth details.
+- **Occupied bandwidth**: The span of RF frequencies used by a signal around its assigned channel frequency, used to determine direct overlap.
+- **Frequency separation**: The spacing between assigned channel frequencies used for near-channel warnings when their occupied ranges do not directly overlap.
+- **Estimated RF occupancy**: A possible frequency range treated as occupied when an active background RF item's actual channel is unknown; the plan marks the range as uncertain.
+- **VHF/UHF classification**: A broad frequency classification used to describe an RF item's operating frequencies. It is separate from the manufacturer's frequency-band code; exact ranges are also retained as reference details.
+- **Regional use restriction**: A jurisdiction-specific rule indicating whether an RF item or frequency option is legal to use in a region.
+- **Restricted frequency**: A frequency marked as illegal for use at the show's location; it remains visible for reference and is clearly identified in spectrum displays.
+- **Inventory**: A saved list of the devices a production has and their deployed channels, independent of location.
+- **Show location**: Coordinates entered for a show project to determine regional restrictions and relevant RF transmitters.
+- **Show project**: A saved set of RF assignments for a particular show or event, based on an inventory and with its own location and assignments.
+- **Setup confirmation**: A manual indication that a selected channel has been configured on the physical wireless equipment.
+- **Mic use status**: A per-mic show status indicating whether the mic is available or in use.
+- **Mic label**: A user-assigned name for an individual microphone or transmitter, independent of its manufacturer and model.
+- **SDR monitoring**: Receive-only use of software-defined radio hardware to observe RF activity and inspect selected frequencies.
+- **SDR host**: The computer that has one or more SDR devices connected. It may be the user's main computer or a remote computer such as a Raspberry Pi.
+- **SDR service**: The local process on an SDR host that manages its connected radios and makes their monitoring data and controls available to the desktop app.
+- **Remote mode**: Viewing and controlling SDR devices connected to a remote SDR host from the user's main computer over the venue's local network. The app can discover hosts automatically or connect by a manually entered address.

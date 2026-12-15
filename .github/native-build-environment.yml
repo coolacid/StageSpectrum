@@ -1,0 +1,12 @@
+name: rf-build
+channels:
+  - conda-forge
+dependencies:
+  - cmake >=3.21
+  - conda-pack
+  - ninja
+  - python >=3.12,<3.13
+  - qt6-main >=6.4
+  - soapysdr
+  - sqlite
+  - yaml-cpp

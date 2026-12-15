@@ -1,0 +1,2923 @@
+created_date: '2026-12-14'
+country: CA
+stations:
+  CBAFT-DT:
+    - station_name: ICI Acadie
+      province: "NB"
+      service_city: Moncton
+      rf_channel: 11
+      latitude: 46.143611
+      longitude: -64.902222
+      coverage_distance_km: 89.8
+  CBAT-DT:
+    - station_name: CBC New Brunswick
+      province: "NB"
+      service_city: Fredericton
+      rf_channel: 31
+      latitude: 45.9475
+      longitude: -66.594444
+      coverage_distance_km: 53.8
+  CBCT-DT:
+    - station_name: CBC Prince Edward Island
+      province: "PE"
+      service_city: Charlottetown
+      rf_channel: 13
+      latitude: 46.212222
+      longitude: -63.341667
+      coverage_distance_km: 92.2
+  CBET-DT:
+    - station_name: CBC Windsor
+      province: "ON"
+      service_city: Windsor
+      rf_channel: 9
+      latitude: 42.153333
+      longitude: -82.953056
+      coverage_distance_km: 95.6
+  CBFT-DT:
+    - station_name: ICI Grand Montréal
+      province: "QC"
+      service_city: Montréal
+      rf_channel: 19
+      latitude: 45.505556
+      longitude: -73.591667
+      coverage_distance_km: 162.1
+  CBHT-DT:
+    - station_name: CBC Nova Scotia
+      province: "NS"
+      service_city: Halifax
+      rf_channel: 32
+      latitude: 44.650833
+      longitude: -63.656944
+      coverage_distance_km: 93.7
+  CBKFT-DT:
+    - station_name: ICI Saskatchewan
+      province: "SK"
+      service_city: Regina
+      rf_channel: 13
+      latitude: 50.482778
+      longitude: -104.505833
+      coverage_distance_km: 66.2
+  CBKT-DT:
+    - station_name: CBC Saskatchewan
+      province: "SK"
+      service_city: Regina
+      rf_channel: 9
+      latitude: 50.482778
+      longitude: -104.505833
+      coverage_distance_km: 77.1
+  CBLFT-DT:
+    - station_name: ICI Ontario
+      province: "ON"
+      service_city: Toronto
+      rf_channel: 25
+      latitude: 43.6425
+      longitude: -79.387222
+      coverage_distance_km: 147.6
+  CBLT-DT:
+    - station_name: CBC Toronto
+      province: "ON"
+      service_city: Toronto
+      rf_channel: 20
+      latitude: 43.6425
+      longitude: -79.387222
+      coverage_distance_km: 149.3
+  CBMT-DT:
+    - station_name: CBC Montreal
+      province: "QC"
+      service_city: Montréal
+      rf_channel: 21
+      latitude: 45.505556
+      longitude: -73.591667
+      coverage_distance_km: 160.7
+  CBNT-DT:
+    - station_name: CBC Newfoundland and Labrador
+      province: "NL"
+      service_city: St. John's
+      rf_channel: 8
+      latitude: 47.534444
+      longitude: -52.789167
+      coverage_distance_km: 98.5
+  CBOFT-DT:
+    - station_name: ICI Ottawa–Gatineau
+      province: "ON"
+      service_city: Ottawa
+      rf_channel: 33
+      latitude: 45.503056
+      longitude: -75.850278
+      coverage_distance_km: 146.7
+  CBOT-DT:
+    - station_name: CBC Ottawa
+      province: "ON"
+      service_city: Ottawa
+      rf_channel: 25
+      latitude: 45.503056
+      longitude: -75.850278
+      coverage_distance_km: 155.3
+  CBRT-DT:
+    - station_name: CBC Calgary
+      province: "AB"
+      service_city: Calgary
+      rf_channel: 21
+      latitude: 51.065
+      longitude: -114.214167
+      coverage_distance_km: 149.8
+  CBUFT-DT:
+    - station_name: ICI Colombie-Britannique
+      province: "BC"
+      service_city: Vancouver
+      rf_channel: 26
+      latitude: 49.353611
+      longitude: -122.956389
+      coverage_distance_km: 117.4
+  CBUT-DT:
+    - station_name: CBC Vancouver
+      province: "BC"
+      service_city: Vancouver
+      rf_channel: 35
+      latitude: 49.353611
+      longitude: -122.956389
+      coverage_distance_km: 138.0
+  CBVT-DT:
+    - station_name: ICI Québec
+      province: "QC"
+      service_city: Québec
+      rf_channel: 25
+      latitude: 46.822778
+      longitude: -71.495278
+      coverage_distance_km: 153.7
+  CBWFT-DT:
+    - station_name: ICI Manitoba
+      province: "MB"
+      service_city: Winnipeg
+      rf_channel: 32
+      latitude: 49.895278
+      longitude: -97.138056
+      coverage_distance_km: 45.0
+  CBWT-DT:
+    - station_name: CBC Manitoba
+      province: "MB"
+      service_city: Winnipeg
+      rf_channel: 27
+      latitude: 49.895278
+      longitude: -97.138056
+      coverage_distance_km: 56.4
+  CBXFT-DT:
+    - station_name: ICI Alberta
+      province: "AB"
+      service_city: Edmonton
+      rf_channel: 27
+      latitude: 53.513333
+      longitude: -113.285
+      coverage_distance_km: 68.3
+  CBXT-DT:
+    - station_name: CBC Edmonton
+      province: "AB"
+      service_city: Edmonton
+      rf_channel: 25
+      latitude: 53.513333
+      longitude: -113.285
+      coverage_distance_km: 89.7
+  CFAP-DT:
+    - station_name: Noovo
+      province: "QC"
+      service_city: Québec
+      rf_channel: 35
+      latitude: 46.8075
+      longitude: -71.216667
+      coverage_distance_km: 75.6
+  CFCF-DT:
+    - station_name: CTV Montreal
+      province: "QC"
+      service_city: Montréal
+      rf_channel: 12
+      latitude: 45.505556
+      longitude: -73.591667
+      coverage_distance_km: 103.0
+  CFCM-DT:
+    - station_name: TVA
+      province: "QC"
+      service_city: Québec
+      rf_channel: 17
+      latitude: 46.8075
+      longitude: -71.216667
+      coverage_distance_km: 99.5
+  CFCN-DT:
+    - station_name: CTV Calgary
+      province: "AB"
+      service_city: Calgary
+      rf_channel: 29
+      latitude: 51.060278
+      longitude: -114.171389
+      coverage_distance_km: 120.9
+  CFCN-DT-13:
+    - station_name: CTV Calgary
+      province: "AB"
+      service_city: Pigeon Mountain
+      rf_channel: 15
+      latitude: 51.034444
+      longitude: -115.208889
+      coverage_distance_km: 35.9
+      rebroadcast: true
+      origin_call_sign: CFCN-DT
+  CFCN-DT-14:
+    - station_name: CTV Calgary
+      province: "AB"
+      service_city: Canmore
+      rf_channel: 26
+      latitude: 51.131111
+      longitude: -115.383056
+      coverage_distance_km: 2.7
+      rebroadcast: true
+      origin_call_sign: CFCN-DT
+  CFCN-DT-2:
+    - station_name: CTV Calgary
+      province: "AB"
+      service_city: Banff
+      rf_channel: 7
+      latitude: 51.199444
+      longitude: -115.611944
+      coverage_distance_km: 27.1
+      rebroadcast: true
+      origin_call_sign: CFCN-DT
+  CFCN-DT-5:
+    - station_name: CTV Calgary
+      province: "AB"
+      service_city: Lethbridge
+      rf_channel: 13
+      latitude: 49.733056
+      longitude: -112.961111
+      coverage_distance_km: 95.1
+      rebroadcast: true
+      origin_call_sign: CFCN-DT
+  CFEG-DT:
+    - station_name:
+      province: "BC"
+      service_city: Abbotsford
+      rf_channel: 28
+      latitude: 49.053333
+      longitude: -122.338611
+      coverage_distance_km: 30.4
+  CFEM-DT:
+    - station_name: TVA Abitibi-Témiscamingue
+      province: "QC"
+      service_city: Rouyn-Noranda
+      rf_channel: 13
+      latitude: 48.264167
+      longitude: -79.044167
+      coverage_distance_km: 93.9
+  CFEM-DT-1:
+    - station_name:
+      province: "QC"
+      service_city: Val d'Or
+      rf_channel: 10
+      latitude: 48.421389
+      longitude: -77.846667
+      coverage_distance_km: 95.4
+  CFER-DT:
+    - station_name: TVA
+      province: "QC"
+      service_city: Rimouski
+      rf_channel: 11
+      latitude: 48.467222
+      longitude: -68.210833
+      coverage_distance_km: 86.2
+  CFFL-DT-1:
+    - station_name:
+      province: "BC"
+      service_city: Fraser Lake
+      rf_channel: 9
+      latitude: 54.033611
+      longitude: -124.628889
+      coverage_distance_km: 27.8
+  CFGC-DT:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: Sudbury
+      rf_channel: 11
+      latitude: 46.505278
+      longitude: -80.959167
+      coverage_distance_km: 84.8
+      rebroadcast: true
+      origin_call_sign: CIII-DT-41
+  CFGC-DT-2:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: North Bay
+      rf_channel: 15
+      latitude: 46.303611
+      longitude: -79.408611
+      coverage_distance_km: 62.2
+      rebroadcast: true
+      origin_call_sign: CIII-DT-41
+  CFGS-DT:
+    - station_name: Noovo Gatineau–Ottawa
+      province: "QC"
+      service_city: Gatineau
+      rf_channel: 34
+      latitude: 45.503056
+      longitude: -75.850278
+      coverage_distance_km: 100.0
+  CFHD-DT:
+    - station_name: ICI Télévision
+      province: "QC"
+      service_city: Montréal
+      rf_channel: 31
+      latitude: 45.503333
+      longitude: -73.596389
+      coverage_distance_km: 58.0
+  CFHO-TV:
+    - station_name:
+      province: "BC"
+      service_city: Houston
+      rf_channel: 8
+      latitude: 54.441667
+      longitude: -126.658611
+      coverage_distance_km: 58.1
+  CFHO-TV-1:
+    - station_name: CTV Vancouver
+      province: "BC"
+      service_city: Smithers
+      rf_channel: 13
+      latitude: 54.740833
+      longitude: -126.982222
+      coverage_distance_km: 46.6
+      rebroadcast: true
+      origin_call_sign: CIVT-DT
+  CFHO-TV-2:
+    - station_name: Global BC
+      province: "BC"
+      service_city: Telkwa
+      rf_channel: 10
+      latitude: 54.774167
+      longitude: -127.223333
+      coverage_distance_km:
+      rebroadcast: true
+      origin_call_sign: CHAN-DT
+  CFJC-TV:
+    - station_name: CFJC TV
+      province: "BC"
+      service_city: Kamloops
+      rf_channel: 4
+      latitude: 50.670833
+      longitude: -120.398611
+      coverage_distance_km: 84.5
+  CFJC-TV-11:
+    - station_name: CFJC TV
+      province: "BC"
+      service_city: Quesnel
+      rf_channel: 7
+      latitude: 52.883333
+      longitude: -122.336111
+      coverage_distance_km:
+      rebroadcast: true
+      origin_call_sign: CFJC-TV
+  CFJC-TV-19:
+    - station_name: CFJC TV
+      province: "BC"
+      service_city: Pritchard
+      rf_channel: 2
+      latitude: 50.648611
+      longitude: -119.837222
+      coverage_distance_km: 11.1
+      rebroadcast: true
+      origin_call_sign: CFJC-TV
+  CFJC-TV-3:
+    - station_name: CFJC TV
+      province: "BC"
+      service_city: Merritt
+      rf_channel: 8
+      latitude: 50.052778
+      longitude: -120.7575
+      coverage_distance_km:
+      rebroadcast: true
+      origin_call_sign: CFJC-TV
+  CFJC-TV-4:
+    - station_name: CFJC TV
+      province: "BC"
+      service_city: Clinton
+      rf_channel: 9
+      latitude: 51.093333
+      longitude: -121.665833
+      coverage_distance_km: 71.1
+      rebroadcast: true
+      origin_call_sign: CFJC-TV
+  CFJC-TV-5:
+    - station_name: CFJC TV
+      province: "BC"
+      service_city: Williams Lake
+      rf_channel: 8
+      latitude: 52.115278
+      longitude: -122.186111
+      coverage_distance_km: 27.6
+      rebroadcast: true
+      origin_call_sign: CFJC-TV
+  CFJC-TV-6:
+    - station_name: CFJC TV
+      province: "BC"
+      service_city: 100 Mile House
+      rf_channel: 5
+      latitude: 51.9
+      longitude: -121.259722
+      coverage_distance_km: 99.6
+      rebroadcast: true
+      origin_call_sign: CFJC-TV
+  CFJC-TV-8:
+    - station_name: CFJC TV
+      province: "BC"
+      service_city: Chase
+      rf_channel: 11
+      latitude: 50.9
+      longitude: -119.643056
+      coverage_distance_km: 45.2
+      rebroadcast: true
+      origin_call_sign: CFJC-TV
+  CFJP-DT:
+    - station_name: Noovo
+      province: "QC"
+      service_city: Montréal
+      rf_channel: 35
+      latitude: 45.505556
+      longitude: -73.591667
+      coverage_distance_km: 93.5
+  CFKM-DT:
+    - station_name: Noovo
+      province: "QC"
+      service_city: Trois-Rivières
+      rf_channel: 34
+      latitude: 46.490833
+      longitude: -72.649444
+      coverage_distance_km: 82.5
+  CFKS-DT:
+    - station_name: Noovo
+      province: "QC"
+      service_city: Sherbrooke
+      rf_channel: 30
+      latitude: 45.311944
+      longitude: -72.241667
+      coverage_distance_km: 90.0
+  CFMT-DT:
+    - station_name: Omni Television
+      province: "ON"
+      service_city: Toronto
+      rf_channel: 30
+      latitude: 43.6425
+      longitude: -79.387222
+      coverage_distance_km: 93.2
+  CFMT-DT-1:
+    - station_name: Omni Television
+      province: "ON"
+      service_city: London
+      rf_channel: 29
+      latitude: 42.954444
+      longitude: -81.354722
+      coverage_distance_km: 79.0
+      rebroadcast: true
+      origin_call_sign: CFMT-DT
+  CFMT-DT-2:
+    - station_name: Omni Television
+      province: "ON"
+      service_city: Ottawa
+      rf_channel: 27
+      latitude: 45.216944
+      longitude: -75.563889
+      coverage_distance_km: 72.9
+      rebroadcast: true
+      origin_call_sign: CFMT-DT
+  CFPL-DT:
+    - station_name: CTV2 London
+      province: "ON"
+      service_city: London
+      rf_channel: 10
+      latitude: 42.949722
+      longitude: -81.264444
+      coverage_distance_km: 118.4
+  CFPM-DT:
+    - station_name:
+      province: "BC"
+      service_city: Passmore
+      rf_channel: 4
+      latitude: 49.546111
+      longitude: -117.681667
+      coverage_distance_km: 2.4
+  CFQC-DT:
+    - station_name: CTV Saskatoon
+      province: "SK"
+      service_city: Saskatoon
+      rf_channel: 8
+      latitude: 52.191667
+      longitude: -106.3875
+      coverage_distance_km: 106.5
+  CFRE-DT:
+    - station_name: Global Regina
+      province: "SK"
+      service_city: Regina
+      rf_channel: 11
+      latitude: 50.595556
+      longitude: -105.07
+      coverage_distance_km: 97.8
+  CFRN-DT:
+    - station_name: CTV Edmonton
+      province: "AB"
+      service_city: Edmonton
+      rf_channel: 12
+      latitude: 53.382778
+      longitude: -113.216944
+      coverage_distance_km: 108.3
+  CFRN-DT-6:
+    - station_name: CTV Edmonton
+      province: "AB"
+      service_city: Red Deer
+      rf_channel: 8
+      latitude: 52.319444
+      longitude: -113.678056
+      coverage_distance_km: 82.7
+      rebroadcast: true
+      origin_call_sign: CFRN-DT
+  CFRS-DT:
+    - station_name: Noovo
+      province: "QC"
+      service_city: Saguenay
+      rf_channel: 13
+      latitude: 48.601111
+      longitude: -70.828889
+      coverage_distance_km: 96.4
+  CFSK-DT:
+    - station_name: Global Saskatoon
+      province: "SK"
+      service_city: Saskatoon
+      rf_channel: 20
+      latitude: 52.174444
+      longitude: -106.434167
+      coverage_distance_km: 66.8
+  CFTF-DT:
+    - station_name: Noovo CFTF
+      province: "QC"
+      service_city: Rivière-du-Loup
+      rf_channel: 7
+      latitude: 47.576944
+      longitude: -69.382778
+      coverage_distance_km: 103.4
+  CFTF-DT-1:
+    - station_name: Noovo CFTF
+      province: "NB"
+      service_city: Edmundston
+      rf_channel: 18
+      latitude: 47.387778
+      longitude: -68.316944
+      coverage_distance_km: 23.0
+      rebroadcast: true
+      origin_call_sign: CFTF-DT
+  CFTF-DT-11:
+    - station_name: Noovo CFTF
+      province: "QC"
+      service_city: Carleton
+      rf_channel: 29
+      latitude: 48.135556
+      longitude: -66.117778
+      coverage_distance_km: 97.9
+      rebroadcast: true
+      origin_call_sign: CFTF-DT
+  CFTF-DT-12:
+    - station_name: Noovo CFTF
+      province: "QC"
+      service_city: Rimouski
+      rf_channel: 18
+      latitude: 48.427222
+      longitude: -68.487222
+      coverage_distance_km: 30.1
+      rebroadcast: true
+      origin_call_sign: CFTF-DT
+  CFTF-DT-6:
+    - station_name: Noovo CFTF
+      province: "QC"
+      service_city: Rivière-du-Loup
+      rf_channel: 11
+      latitude: 47.857778
+      longitude: -69.5525
+      coverage_distance_km: 14.4
+      rebroadcast: true
+      origin_call_sign: CFTF-DT
+  CFTF-DT-7:
+    - station_name: Noovo CFTF
+      province: "QC"
+      service_city: Sept-Iles
+      rf_channel: 7
+      latitude: 50.171944
+      longitude: -66.7375
+      coverage_distance_km: 52.1
+      rebroadcast: true
+      origin_call_sign: CFTF-DT
+  CFTK-TV:
+    - station_name: CFTK-TV
+      province: "BC"
+      service_city: Terrace
+      rf_channel: 3
+      latitude: 54.517778
+      longitude: -128.4725
+      coverage_distance_km: 140.4
+  CFTK-TV-1:
+    - station_name: CFTK TV
+      province: "BC"
+      service_city: Prince Rupert
+      rf_channel: 6
+      latitude: 54.283333
+      longitude: -130.314444
+      coverage_distance_km: 104.1
+      rebroadcast: true
+      origin_call_sign: CFTK-TV
+  CFTK-TV-2:
+    - station_name: CFTK TV
+      province: "BC"
+      service_city: Smithers
+      rf_channel: 5
+      latitude: 54.741389
+      longitude: -126.981944
+      coverage_distance_km: 49.4
+      rebroadcast: true
+      origin_call_sign: CFTK-TV
+  CFTM-DT:
+    - station_name: TVA
+      province: "QC"
+      service_city: Montréal
+      rf_channel: 11
+      latitude: 45.505556
+      longitude: -73.591667
+      coverage_distance_km: 103.6
+  CFTO-DT:
+    - station_name: CTV Toronto
+      province: "ON"
+      service_city: Toronto
+      rf_channel: 8
+      latitude: 43.6425
+      longitude: -79.387222
+      coverage_distance_km: 105.4
+  CFTO-DT-21:
+    - station_name: CTV Toronto
+      province: "ON"
+      service_city: Orillia
+      rf_channel: 21
+      latitude: 44.867778
+      longitude: -79.594722
+      coverage_distance_km: 73.2
+      rebroadcast: true
+      origin_call_sign: CFTO-DT
+  CFTO-DT-54:
+    - station_name: CTV Toronto
+      province: "ON"
+      service_city: Peterborough
+      rf_channel: 35
+      latitude: 44.445556
+      longitude: -78.533056
+      coverage_distance_km: 84.5
+      rebroadcast: true
+      origin_call_sign: CFTO-DT
+  CFTU-DT:
+    - station_name: savoir média
+      province: "QC"
+      service_city: Montréal
+      rf_channel: 29
+      latitude: 45.503056
+      longitude: -73.615556
+      coverage_distance_km: 50.4
+  CFTV-DT:
+    - station_name: 'CFTV-DT 34: Community Focus Television'
+      province: "ON"
+      service_city: Leamington
+      rf_channel: 30
+      latitude: 42.093889
+      longitude: -82.73
+      coverage_distance_km: 27.5
+  CFTY-TV:
+    - station_name:
+      province: "BC"
+      service_city: Topley
+      rf_channel: 11
+      latitude: 54.503333
+      longitude: -126.284444
+      coverage_distance_km:
+  CFUM-DT:
+    - station_name: U Multicultural TV
+      province: "MB"
+      service_city: Winnipeg
+      rf_channel: 14
+      latitude: 49.895833
+      longitude: -97.137778
+      coverage_distance_km: 52.8
+  CFVS-DT:
+    - station_name: Noovo Abitibi-Témiscamingue
+      province: "QC"
+      service_city: Val d'Or
+      rf_channel: 25
+      latitude: 48.421389
+      longitude: -77.846667
+      coverage_distance_km: 80.3
+  CFVS-DT-1:
+    - station_name:
+      province: "QC"
+      service_city: Rouyn-Noranda
+      rf_channel: 20
+      latitude: 48.264167
+      longitude: -79.044167
+      coverage_distance_km: 73.3
+  CFYK-DT:
+    - station_name: CBC North
+      province: "NT"
+      service_city: Yellowknife
+      rf_channel: 8
+      latitude: 62.446667
+      longitude: -114.36
+      coverage_distance_km: 40.7
+  CH2015-DT:
+    - station_name:
+      province: "BC"
+      service_city: Hazelton
+      rf_channel: 7
+      latitude: 55.204167
+      longitude: -127.695278
+      coverage_distance_km: 18.8
+  CH2024-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fraser Lake
+      rf_channel: 23
+      latitude: 54.033611
+      longitude: -124.628889
+      coverage_distance_km: 35.4
+  CH2025-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fraser Lake
+      rf_channel: 30
+      latitude: 54.033611
+      longitude: -124.628889
+      coverage_distance_km: 36.1
+  CH2030-DT:
+    - station_name:
+      province: "BC"
+      service_city: Endako
+      rf_channel: 3
+      latitude: 54.039444
+      longitude: -125.102222
+      coverage_distance_km: 29.2
+  CH2031-DT:
+    - station_name:
+      province: "BC"
+      service_city: Endako
+      rf_channel: 21
+      latitude: 54.039444
+      longitude: -125.102222
+      coverage_distance_km: 25.2
+  CH2032-DT:
+    - station_name:
+      province: "BC"
+      service_city: Endako
+      rf_channel: 35
+      latitude: 54.039444
+      longitude: -125.102222
+      coverage_distance_km: 24.2
+  CH2035-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fort Fraser
+      rf_channel: 7
+      latitude: 54.033611
+      longitude: -124.628889
+      coverage_distance_km: 20.7
+  CH2308-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fraser Lake
+      rf_channel: 15
+      latitude: 54.033611
+      longitude: -124.628889
+      coverage_distance_km: 34.2
+  CH2309-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fraser Lake
+      rf_channel: 17
+      latitude: 54.033611
+      longitude: -124.628889
+      coverage_distance_km: 34.3
+  CH2352:
+    - station_name:
+      province: "SK"
+      service_city: Green Lake
+      rf_channel: 2
+      latitude: 54.281389
+      longitude: -107.793333
+      coverage_distance_km: 16.4
+  CH2353:
+    - station_name:
+      province: "SK"
+      service_city: Green Lake
+      rf_channel: 5
+      latitude: 54.281389
+      longitude: -107.793333
+      coverage_distance_km: 15.9
+  CH2384-DT:
+    - station_name:
+      province: "BC"
+      service_city: Chetwynd
+      rf_channel: 12
+      latitude: 55.668611
+      longitude: -121.581944
+      coverage_distance_km: 30.4
+  CH2516-DT:
+    - station_name:
+      province: "BC"
+      service_city: Logan Lake
+      rf_channel: 14
+      latitude: 50.500278
+      longitude: -120.813056
+      coverage_distance_km: 20.4
+  CH2518-DT:
+    - station_name:
+      province: "BC"
+      service_city: Logan Lake
+      rf_channel: 18
+      latitude: 50.500278
+      longitude: -120.813056
+      coverage_distance_km: 20.3
+  CH2519-DT:
+    - station_name:
+      province: "BC"
+      service_city: Logan Lake
+      rf_channel: 26
+      latitude: 50.500278
+      longitude: -120.813056
+      coverage_distance_km: 20.3
+  CH2520-DT:
+    - station_name:
+      province: "BC"
+      service_city: Logan Lake
+      rf_channel: 30
+      latitude: 50.500278
+      longitude: -120.813056
+      coverage_distance_km: 20.3
+  CH2549:
+    - station_name:
+      province: "SK"
+      service_city: Beauval
+      rf_channel: 13
+      latitude: 55.148333
+      longitude: -107.602222
+      coverage_distance_km: 5.4
+  CH2793:
+    - station_name:
+      province: "BC"
+      service_city: Granisle
+      rf_channel: 4
+      latitude: 54.884444
+      longitude: -126.218611
+      coverage_distance_km: 5.2
+  CH2794:
+    - station_name:
+      province: "BC"
+      service_city: Granisle
+      rf_channel: 6
+      latitude: 54.884444
+      longitude: -126.218611
+      coverage_distance_km: 5.2
+  CH2795-DT:
+    - station_name:
+      province: "BC"
+      service_city: Granisle
+      rf_channel: 8
+      latitude: 54.884444
+      longitude: -126.218611
+      coverage_distance_km: 9.2
+  CH2796:
+    - station_name:
+      province: "BC"
+      service_city: Granisle
+      rf_channel: 9
+      latitude: 54.884444
+      longitude: -126.218611
+      coverage_distance_km: 8.2
+  CH2797-DT:
+    - station_name:
+      province: "BC"
+      service_city: Granisle
+      rf_channel: 10
+      latitude: 54.884444
+      longitude: -126.218611
+      coverage_distance_km: 9.8
+  CH2798:
+    - station_name:
+      province: "BC"
+      service_city: Granisle
+      rf_channel: 11
+      latitude: 54.884444
+      longitude: -126.218611
+      coverage_distance_km: 9.4
+  CH2799:
+    - station_name:
+      province: "BC"
+      service_city: Granisle
+      rf_channel: 12
+      latitude: 54.884444
+      longitude: -126.218611
+      coverage_distance_km: 5.7
+  CH2800:
+    - station_name:
+      province: "BC"
+      service_city: Granisle
+      rf_channel: 13
+      latitude: 54.884444
+      longitude: -126.218611
+      coverage_distance_km: 5.7
+  CH2830:
+    - station_name:
+      province: "SK"
+      service_city: Jans Bay
+      rf_channel: 6
+      latitude: 55.103333
+      longitude: -108.220278
+      coverage_distance_km:
+  CH2926-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fort St. James
+      rf_channel: 7
+      latitude: 54.434722
+      longitude: -124.546667
+      coverage_distance_km: 23.8
+  CH2927-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fort St. James
+      rf_channel: 14
+      latitude: 54.434722
+      longitude: -124.546667
+      coverage_distance_km: 30.7
+  CH3035-DT:
+    - station_name:
+      province: "BC"
+      service_city: Stones Bay
+      rf_channel: 4
+      latitude: 54.434722
+      longitude: -124.546667
+      coverage_distance_km: 22.5
+  CH3036-DT:
+    - station_name:
+      province: "BC"
+      service_city: Stones Bay
+      rf_channel: 5
+      latitude: 54.434722
+      longitude: -124.546667
+      coverage_distance_km: 22.5
+  CH3037-DT:
+    - station_name:
+      province: "BC"
+      service_city: Stones Bay
+      rf_channel: 2
+      latitude: 54.434722
+      longitude: -124.546667
+      coverage_distance_km: 22.7
+  CH3038-DT:
+    - station_name:
+      province: "BC"
+      service_city: Stones Bay
+      rf_channel: 9
+      latitude: 54.434722
+      longitude: -124.546667
+      coverage_distance_km: 23.8
+  CH3040-DT:
+    - station_name:
+      province: "BC"
+      service_city: Stones Bay
+      rf_channel: 11
+      latitude: 54.434722
+      longitude: -124.546667
+      coverage_distance_km: 23.6
+  CH3041-DT:
+    - station_name:
+      province: "BC"
+      service_city: Stones Bay
+      rf_channel: 13
+      latitude: 54.434722
+      longitude: -124.546667
+      coverage_distance_km: 23.6
+  CH3083-DT:
+    - station_name:
+      province: "BC"
+      service_city: Logan Lake
+      rf_channel: 34
+      latitude: 50.500278
+      longitude: -120.813056
+      coverage_distance_km: 21.0
+  CH4023-DT:
+    - station_name:
+      province: "BC"
+      service_city: Valemount
+      rf_channel: 9
+      latitude: 52.841667
+      longitude: -119.258056
+      coverage_distance_km: 3.4
+  CH4088:
+    - station_name:
+      province: "BC"
+      service_city: Granisle
+      rf_channel: 7
+      latitude: 54.884444
+      longitude: -126.218611
+      coverage_distance_km: 6.1
+  CH4148-DT:
+    - station_name:
+      province: "BC"
+      service_city: Chetwynd
+      rf_channel: 24
+      latitude: 55.668611
+      longitude: -121.581944
+      coverage_distance_km: 31.8
+  CH4277:
+    - station_name:
+      province: "BC"
+      service_city: 'Coldwater I R #1'
+      rf_channel: 9
+      latitude: 50.029722
+      longitude: -120.855
+      coverage_distance_km:
+  CH4278:
+    - station_name:
+      province: "BC"
+      service_city: 'Coldwater I R #1'
+      rf_channel: 13
+      latitude: 50.029722
+      longitude: -120.855
+      coverage_distance_km:
+  CH4297:
+    - station_name:
+      province: "BC"
+      service_city: Bralorne
+      rf_channel: 2
+      latitude: 50.784167
+      longitude: -122.825833
+      coverage_distance_km:
+  CH4298:
+    - station_name:
+      province: "BC"
+      service_city: Bralorne
+      rf_channel: 5
+      latitude: 50.784167
+      longitude: -122.825833
+      coverage_distance_km:
+  CH4299:
+    - station_name:
+      province: "BC"
+      service_city: Bralorne
+      rf_channel: 8
+      latitude: 50.784167
+      longitude: -122.825833
+      coverage_distance_km:
+  CH4300:
+    - station_name:
+      province: "BC"
+      service_city: Bralorne
+      rf_channel: 13
+      latitude: 50.784167
+      longitude: -122.825833
+      coverage_distance_km:
+  CH4303-DT:
+    - station_name:
+      province: "BC"
+      service_city: Endako
+      rf_channel: 29
+      latitude: 54.039444
+      longitude: -125.102222
+      coverage_distance_km: 25.0
+  CH4304-DT:
+    - station_name:
+      province: "BC"
+      service_city: Endako
+      rf_channel: 31
+      latitude: 54.039444
+      longitude: -125.102222
+      coverage_distance_km: 24.9
+  CH4314:
+    - station_name:
+      province: "BC"
+      service_city: Bralorne
+      rf_channel: 10
+      latitude: 50.784167
+      longitude: -122.825833
+      coverage_distance_km:
+  CH4315:
+    - station_name:
+      province: "BC"
+      service_city: 'Coldwater I R #1'
+      rf_channel: 7
+      latitude: 50.029722
+      longitude: -120.855
+      coverage_distance_km:
+  CH4331-DT:
+    - station_name:
+      province: "BC"
+      service_city: Valemount
+      rf_channel: 11
+      latitude: 52.841667
+      longitude: -119.258056
+      coverage_distance_km: 3.3
+  CH4332-DT:
+    - station_name:
+      province: "BC"
+      service_city: Valemount
+      rf_channel: 13
+      latitude: 52.841667
+      longitude: -119.258056
+      coverage_distance_km: 3.3
+  CH4333-DT:
+    - station_name:
+      province: "BC"
+      service_city: Burns Lake
+      rf_channel: 7
+      latitude: 54.256389
+      longitude: -125.678889
+      coverage_distance_km: 39.4
+  CH4334-DT:
+    - station_name:
+      province: "BC"
+      service_city: Chetwynd
+      rf_channel: 30
+      latitude: 55.668611
+      longitude: -121.581944
+      coverage_distance_km: 32.7
+  CH4337-DT:
+    - station_name:
+      province: "BC"
+      service_city: Endako
+      rf_channel: 33
+      latitude: 54.039444
+      longitude: -125.102222
+      coverage_distance_km: 24.4
+  CH4355:
+    - station_name:
+      province: "BC"
+      service_city: Topley
+      rf_channel: 6
+      latitude: 54.503333
+      longitude: -126.284444
+      coverage_distance_km:
+  CH4374-DT:
+    - station_name:
+      province: "BC"
+      service_city: Burns Lake
+      rf_channel: 10
+      latitude: 54.256389
+      longitude: -125.678889
+      coverage_distance_km: 39.0
+  CH4375-DT:
+    - station_name:
+      province: "BC"
+      service_city: Burns Lake
+      rf_channel: 13
+      latitude: 54.256389
+      longitude: -125.678889
+      coverage_distance_km: 39.3
+  CH4382-DT:
+    - station_name:
+      province: "BC"
+      service_city: Hazelton
+      rf_channel: 11
+      latitude: 55.204167
+      longitude: -127.695278
+      coverage_distance_km: 18.7
+  CH4383-DT:
+    - station_name:
+      province: "BC"
+      service_city: Hazelton
+      rf_channel: 13
+      latitude: 55.204167
+      longitude: -127.695278
+      coverage_distance_km: 18.6
+  CH4418-DT:
+    - station_name:
+      province: "BC"
+      service_city: New Denver
+      rf_channel: 8
+      latitude: 49.988056
+      longitude: -117.378611
+      coverage_distance_km: 3.0
+  CH4433-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fraser Lake
+      rf_channel: 19
+      latitude: 54.033611
+      longitude: -124.628889
+      coverage_distance_km: 34.8
+  CH4441:
+    - station_name: Knowledge Network
+      province: "BC"
+      service_city: Telkwa
+      rf_channel: 20
+      latitude: 54.774167
+      longitude: -127.223333
+      coverage_distance_km:
+      rebroadcast: true
+      origin_call_sign:
+  CH4442:
+    - station_name:
+      province: "BC"
+      service_city: Smithers
+      rf_channel: 31
+      latitude: 54.740833
+      longitude: -126.982222
+      coverage_distance_km:
+  CH4443:
+    - station_name:
+      province: "BC"
+      service_city: Houston
+      rf_channel: 18
+      latitude: 54.441667
+      longitude: -126.658611
+      coverage_distance_km:
+  CH4467:
+    - station_name:
+      province: "BC"
+      service_city: Ootsa Lake
+      rf_channel: 5
+      latitude: 53.871667
+      longitude: -126.0125
+      coverage_distance_km: 47.7
+  CH4469:
+    - station_name:
+      province: "BC"
+      service_city: Granisle
+      rf_channel: 2
+      latitude: 54.884444
+      longitude: -126.218611
+      coverage_distance_km: 5.3
+  CH4471:
+    - station_name:
+      province: "BC"
+      service_city: Granisle
+      rf_channel: 5
+      latitude: 54.884444
+      longitude: -126.218611
+      coverage_distance_km: 5.2
+  CH4475:
+    - station_name:
+      province: "BC"
+      service_city: Spences Bridge
+      rf_channel: 15
+      latitude: 50.423056
+      longitude: -121.347222
+      coverage_distance_km:
+  CH4475-DT:
+    - station_name:
+      province: "BC"
+      service_city: Spences Bridge
+      rf_channel: 15
+      latitude: 50.423056
+      longitude: -121.3475
+      coverage_distance_km: 1.8
+  CH4476:
+    - station_name:
+      province: "BC"
+      service_city: Spences Bridge
+      rf_channel: 19
+      latitude: 50.423056
+      longitude: -121.347222
+      coverage_distance_km:
+  CH4476-DT:
+    - station_name:
+      province: "BC"
+      service_city: Spences Bridge
+      rf_channel: 19
+      latitude: 50.423056
+      longitude: -121.3475
+      coverage_distance_km: 1.9
+  CH4480:
+    - station_name:
+      province: "BC"
+      service_city: Spences Bridge
+      rf_channel: 23
+      latitude: 50.423056
+      longitude: -121.347222
+      coverage_distance_km:
+  CH4480-DT:
+    - station_name:
+      province: "BC"
+      service_city: Spences Bridge
+      rf_channel: 23
+      latitude: 50.423056
+      longitude: -121.3475
+      coverage_distance_km: 1.7
+  CH4490-DT:
+    - station_name:
+      province: "BC"
+      service_city: Winfield
+      rf_channel: 34
+      latitude: 50.085
+      longitude: -119.423889
+      coverage_distance_km: 38.7
+  CH4491-DT:
+    - station_name:
+      province: "BC"
+      service_city: Winfield
+      rf_channel: 31
+      latitude: 50.085
+      longitude: -119.423889
+      coverage_distance_km: 38.8
+  CH4620:
+    - station_name:
+      province: "SK"
+      service_city: Green Lake
+      rf_channel: 11
+      latitude: 54.281389
+      longitude: -107.793333
+      coverage_distance_km: 14.6
+  CH4621:
+    - station_name:
+      province: "SK"
+      service_city: Green Lake
+      rf_channel: 13
+      latitude: 54.281389
+      longitude: -107.793333
+      coverage_distance_km: 14.5
+  CH5248:
+    - station_name:
+      province: "MB"
+      service_city: Neepawa
+      rf_channel: 30
+      latitude: 50.229722
+      longitude: -99.466111
+      coverage_distance_km: 14.1
+  CH5412-DT:
+    - station_name:
+      province: "BC"
+      service_city: McBride
+      rf_channel: 17
+      latitude: 53.281111
+      longitude: -120.233056
+      coverage_distance_km: 27.5
+  CH5530-DT:
+    - station_name:
+      province: "BC"
+      service_city: Logan Lake
+      rf_channel: 16
+      latitude: 50.500278
+      longitude: -120.813056
+      coverage_distance_km: 22.2
+  CH5531-DT:
+    - station_name:
+      province: "BC"
+      service_city: Logan Lake
+      rf_channel: 20
+      latitude: 50.500278
+      longitude: -120.813056
+      coverage_distance_km: 22.1
+  CH5532-DT:
+    - station_name:
+      province: "BC"
+      service_city: Logan Lake
+      rf_channel: 24
+      latitude: 50.500278
+      longitude: -120.813056
+      coverage_distance_km: 22.0
+  CH5533-DT:
+    - station_name:
+      province: "BC"
+      service_city: Logan Lake
+      rf_channel: 28
+      latitude: 50.500278
+      longitude: -120.813056
+      coverage_distance_km: 22.5
+  CH5534-DT:
+    - station_name:
+      province: "BC"
+      service_city: Logan Lake
+      rf_channel: 32
+      latitude: 50.500278
+      longitude: -120.813056
+      coverage_distance_km: 21.0
+  CH5670-DT:
+    - station_name:
+      province: "BC"
+      service_city: New Denver
+      rf_channel: 10
+      latitude: 49.988056
+      longitude: -117.378611
+      coverage_distance_km: 3.1
+  CH5796-DT:
+    - station_name:
+      province: "BC"
+      service_city: McBride
+      rf_channel: 19
+      latitude: 53.281111
+      longitude: -120.233056
+      coverage_distance_km: 27.5
+  CH5797-DT:
+    - station_name:
+      province: "BC"
+      service_city: McBride
+      rf_channel: 23
+      latitude: 53.281111
+      longitude: -120.233056
+      coverage_distance_km: 27.4
+  CH5798-DT:
+    - station_name:
+      province: "BC"
+      service_city: McBride
+      rf_channel: 21
+      latitude: 53.281111
+      longitude: -120.233056
+      coverage_distance_km: 27.4
+  CH6457-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fort St. James
+      rf_channel: 35
+      latitude: 54.443333
+      longitude: -124.225278
+      coverage_distance_km: 24.1
+  CH6459-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fort St. James
+      rf_channel: 18
+      latitude: 54.443333
+      longitude: -124.225278
+      coverage_distance_km: 24.4
+  CH6460-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fort St. James
+      rf_channel: 22
+      latitude: 54.443333
+      longitude: -124.225278
+      coverage_distance_km: 24.3
+  CH6461-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fort St. James
+      rf_channel: 26
+      latitude: 54.443333
+      longitude: -124.225278
+      coverage_distance_km: 24.2
+  CH6496-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fort St. James
+      rf_channel: 24
+      latitude: 54.443333
+      longitude: -124.225278
+      coverage_distance_km: 24.3
+  CH6497-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fort St. James
+      rf_channel: 28
+      latitude: 54.443333
+      longitude: -124.225278
+      coverage_distance_km: 24.2
+  CH6498-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fort St. James
+      rf_channel: 31
+      latitude: 54.443333
+      longitude: -124.225278
+      coverage_distance_km: 24.1
+  CH6499-DT:
+    - station_name:
+      province: "BC"
+      service_city: Fort St. James
+      rf_channel: 33
+      latitude: 54.443333
+      longitude: -124.225278
+      coverage_distance_km: 24.1
+  CHAN-DT:
+    - station_name: Global BC
+      province: "BC"
+      service_city: Vancouver
+      rf_channel: 22
+      latitude: 49.345
+      longitude: -122.972778
+      coverage_distance_km: 108.0
+  CHAN-DT-1:
+    - station_name: Global BC
+      province: "BC"
+      service_city: Chilliwack
+      rf_channel: 31
+      latitude: 49.069722
+      longitude: -122.027222
+      coverage_distance_km: 44.4
+      rebroadcast: true
+      origin_call_sign: CHAN-DT
+  CHAN-DT-4:
+    - station_name: Global BC
+      province: "BC"
+      service_city: Courtenay
+      rf_channel: 25
+      latitude: 49.748333
+      longitude: -125.249444
+      coverage_distance_km: 67.8
+      rebroadcast: true
+      origin_call_sign: CHAN-DT
+  CHAU-DT:
+    - station_name: CIMT/CHAU TVA
+      province: "QC"
+      service_city: Carleton
+      rf_channel: 5
+      latitude: 48.135556
+      longitude: -66.117778
+      coverage_distance_km: 129.1
+  CHAU-DT-12:
+    - station_name:
+      province: "QC"
+      service_city: Cap-aux-Meules
+      rf_channel: 12
+      latitude: 47.3825
+      longitude: -61.919167
+      coverage_distance_km: 28.9
+  CHAU-DT-5:
+    - station_name:
+      province: "QC"
+      service_city: Percé
+      rf_channel: 11
+      latitude: 48.526667
+      longitude: -64.243611
+      coverage_distance_km: 94.7
+  CHBL-TV:
+    - station_name:
+      province: "BC"
+      service_city: Ootsa Lake
+      rf_channel: 11
+      latitude: 53.871667
+      longitude: -126.0125
+      coverage_distance_km: 45.6
+  CHBX-TV:
+    - station_name: CTV Northern Ontario
+      province: "ON"
+      service_city: Sault Ste Marie
+      rf_channel: 2
+      latitude: 46.594444
+      longitude: -84.35
+      coverage_distance_km: 185.8
+  CHCH-DT:
+    - station_name: CHCH
+      province: "ON"
+      service_city: Hamilton
+      rf_channel: 15
+      latitude: 43.303889
+      longitude: -79.961111
+      coverage_distance_km: 132.1
+  CHCH-DT-1:
+    - station_name: CHCH
+      province: "ON"
+      service_city: Ottawa
+      rf_channel: 22
+      latitude: 45.216944
+      longitude: -75.563889
+      coverage_distance_km: 93.2
+      rebroadcast: true
+      origin_call_sign: CHCH-DT
+  CHCH-DT-2:
+    - station_name: CHCH
+      province: "ON"
+      service_city: London
+      rf_channel: 14
+      latitude: 42.840833
+      longitude: -81.858056
+      coverage_distance_km: 112.1
+      rebroadcast: true
+      origin_call_sign: CHCH-DT
+  CHCH-DT-3:
+    - station_name: CHCH
+      province: "ON"
+      service_city: Muskoka
+      rf_channel: 28
+      latitude: 44.970556
+      longitude: -79.7825
+      coverage_distance_km: 100.1
+      rebroadcast: true
+      origin_call_sign: CHCH-DT
+  CHCH-TV-6:
+    - station_name: CHCH
+      province: "ON"
+      service_city: North Bay
+      rf_channel: 32
+      latitude: 46.303611
+      longitude: -79.408611
+      coverage_distance_km: 57.2
+      rebroadcast: true
+      origin_call_sign: CHCH-DT
+  CHCH-TV-7:
+    - station_name: CHCH
+      province: "ON"
+      service_city: Timmins
+      rf_channel: 11
+      latitude: 48.470556
+      longitude: -81.296667
+      coverage_distance_km: 55.4
+      rebroadcast: true
+      origin_call_sign: CHCH-DT
+  CHCJ-DT:
+    - station_name:
+      province: "ON"
+      service_city: Hamilton
+      rf_channel: 35
+      latitude: 43.231667
+      longitude: -79.859167
+      coverage_distance_km: 108.5
+  CHCO-DT:
+    - station_name:
+      province: "NB"
+      service_city: St. Andrews
+      rf_channel: 26
+      latitude: 45.080833
+      longitude: -67.058056
+      coverage_distance_km: 15.4
+  CHCV-DT:
+    - station_name:
+      province: "BC"
+      service_city: Crescent Valley
+      rf_channel: 24
+      latitude: 49.486944
+      longitude: -117.546111
+      coverage_distance_km: 43.0
+  CHEK-DT:
+    - station_name: CHEK
+      province: "BC"
+      service_city: Victoria
+      rf_channel: 16
+      latitude: 48.774444
+      longitude: -123.171111
+      coverage_distance_km: 85.5
+  CHEM-DT:
+    - station_name: TVA
+      province: "QC"
+      service_city: Trois-Rivières
+      rf_channel: 9
+      latitude: 46.501944
+      longitude: -72.635833
+      coverage_distance_km: 93.5
+  CHET-DT:
+    - station_name:
+      province: "BC"
+      service_city: Chetwynd
+      rf_channel: 28
+      latitude: 55.668611
+      longitude: -121.581944
+      coverage_distance_km: 31.7
+  CHEX-DT:
+    - station_name: Global Peterborough
+      province: "ON"
+      service_city: Peterborough
+      rf_channel: 12
+      latitude: 44.328056
+      longitude: -78.299444
+      coverage_distance_km: 103.0
+  CHEX-DT-2:
+    - station_name: Global Durham
+      province: "ON"
+      service_city: Oshawa
+      rf_channel: 29
+      latitude: 43.954167
+      longitude: -78.806389
+      coverage_distance_km: 28.3
+  CHFD-DT:
+    - station_name: Global Thunder Bay
+      province: "ON"
+      service_city: Thunder Bay
+      rf_channel: 4
+      latitude: 48.524167
+      longitude: -89.114722
+      coverage_distance_km: 90.0
+  CHHH-TV:
+    - station_name:
+      province: "BC"
+      service_city: Ootsa Lake
+      rf_channel: 10
+      latitude: 53.871667
+      longitude: -126.0125
+      coverage_distance_km: 48.0
+  CHHZ-DT:
+    - station_name:
+      province: "BC"
+      service_city: Hazelton
+      rf_channel: 9
+      latitude: 55.204167
+      longitude: -127.695278
+      coverage_distance_km: 18.7
+  CHKL-DT:
+    - station_name:
+      province: "BC"
+      service_city: Kelowna
+      rf_channel: 24
+      latitude: 49.966667
+      longitude: -119.528889
+      coverage_distance_km: 98.2
+  CHKL-DT-1:
+    - station_name:
+      province: "BC"
+      service_city: Penticton
+      rf_channel: 30
+      latitude: 49.659444
+      longitude: -119.572778
+      coverage_distance_km: 71.5
+  CHKL-DT-2:
+    - station_name:
+      province: "BC"
+      service_city: Vernon
+      rf_channel: 22
+      latitude: 50.278611
+      longitude: -119.315833
+      coverage_distance_km: 59.4
+  CHKM-DT:
+    - station_name:
+      province: "BC"
+      service_city: Kamloops
+      rf_channel: 22
+      latitude: 50.670833
+      longitude: -120.398611
+      coverage_distance_km: 63.8
+  CHLT-DT:
+    - station_name: TVA
+      province: "QC"
+      service_city: Sherbrooke
+      rf_channel: 8
+      latitude: 45.311944
+      longitude: -72.241667
+      coverage_distance_km: 103.5
+  CHMG-DT:
+    - station_name: Télé-Mag Canal 10
+      province: "QC"
+      service_city: Québec
+      rf_channel: 10
+      latitude: 46.771111
+      longitude: -71.282222
+      coverage_distance_km: 24.5
+  CHMI-DT:
+    - station_name: Citytv Winnipeg
+      province: "MB"
+      service_city: Portage La Prairie
+      rf_channel: 13
+      latitude: 49.873889
+      longitude: -97.740833
+      coverage_distance_km: 92.0
+  CHNB-DT:
+    - station_name: Global New Brunswick
+      province: "NB"
+      service_city: Saint John
+      rf_channel: 12
+      latitude: 45.477778
+      longitude: -66.233333
+      coverage_distance_km: 85.3
+  CHNE-TV:
+    - station_name:
+      province: "NS"
+      service_city: Cheticamp
+      rf_channel: 36
+      latitude: 46.606667
+      longitude: -61.053333
+      coverage_distance_km: 21.6
+  CHNM-DT:
+    - station_name: Omni Television
+      province: "BC"
+      service_city: Vancouver
+      rf_channel: 20
+      latitude: 49.353611
+      longitude: -122.956389
+      coverage_distance_km: 104.6
+  CHNM-DT-1:
+    - station_name:
+      province: "BC"
+      service_city: Victoria
+      rf_channel: 29
+      latitude: 48.425
+      longitude: -123.336944
+      coverage_distance_km: 44.7
+  CHNU-DT:
+    - station_name: Joytv
+      province: "BC"
+      service_city: Fraser Valley
+      rf_channel: 24
+      latitude: 49.354444
+      longitude: -122.958333
+      coverage_distance_km: 120.8
+  CHNU-DT-1:
+    - station_name:
+      province: "BC"
+      service_city: Victoria
+      rf_channel: 21
+      latitude: 48.425
+      longitude: -123.336944
+      coverage_distance_km: 44.9
+  CHOT-DT:
+    - station_name: TVA Gatineau–Ottawa
+      province: "QC"
+      service_city: Gatineau
+      rf_channel: 32
+      latitude: 45.503056
+      longitude: -75.850278
+      coverage_distance_km: 119.2
+  CHRO-DT-43:
+    - station_name:
+      province: "ON"
+      service_city: Ottawa
+      rf_channel: 35
+      latitude: 45.217222
+      longitude: -75.563611
+      coverage_distance_km: 83.6
+  CHRO-TV:
+    - station_name: CTV2 Ottawa
+      province: "ON"
+      service_city: Pembroke
+      rf_channel: 5
+      latitude: 45.833889
+      longitude: -77.163611
+      coverage_distance_km: 170.0
+  CHSH-TV-2:
+    - station_name:
+      province: "BC"
+      service_city: Chase
+      rf_channel: 13
+      latitude: 50.9
+      longitude: -119.643056
+      coverage_distance_km: 40.9
+  CHVC-DT-1:
+    - station_name:
+      province: "BC"
+      service_city: Valemount
+      rf_channel: 7
+      latitude: 52.841667
+      longitude: -119.258056
+      coverage_distance_km: 3.4
+  CHVC-TV:
+    - station_name:
+      province: "BC"
+      service_city: Valemount
+      rf_channel: 32
+      latitude: 52.828611
+      longitude: -119.272778
+      coverage_distance_km:
+  CHWI-DT:
+    - station_name: CTV2 Windsor
+      province: "ON"
+      service_city: Wheatley
+      rf_channel: 16
+      latitude: 42.141667
+      longitude: -82.446667
+      coverage_distance_km: 52.4
+  CHWI-DT-60:
+    - station_name:
+      province: "ON"
+      service_city: Windsor
+      rf_channel: 17
+      latitude: 42.316111
+      longitude: -83.04
+      coverage_distance_km: 20.2
+  CHWW-DT:
+    - station_name:
+      province: "BC"
+      service_city: Winlaw
+      rf_channel: 16
+      latitude: 49.555833
+      longitude: -117.596389
+      coverage_distance_km: 59.6
+  CIBR-TV:
+    - station_name:
+      province: "BC"
+      service_city: Brisco
+      rf_channel: 11
+      latitude: 50.841667
+      longitude: -116.326111
+      coverage_distance_km:
+  CICA-DT:
+    - station_name:
+      province: "ON"
+      service_city: Toronto
+      rf_channel: 19
+      latitude: 43.6425
+      longitude: -79.387222
+      coverage_distance_km: 142.8
+  CICC-DT:
+    - station_name: CTV Yorkton
+      province: "SK"
+      service_city: Yorkton
+      rf_channel: 10
+      latitude: 51.209167
+      longitude: -102.733889
+      coverage_distance_km: 54.7
+  CICI-TV:
+    - station_name: CTV Northern Ontario
+      province: "ON"
+      service_city: Sudbury
+      rf_channel: 5
+      latitude: 46.500833
+      longitude: -81.02
+      coverage_distance_km: 191.0
+  CICO-DT-18:
+    - station_name: TVO
+      province: "ON"
+      service_city: London
+      rf_channel: 18
+      latitude: 42.954444
+      longitude: -81.354722
+      coverage_distance_km: 71.7
+      rebroadcast: true
+      origin_call_sign: CICA-DT
+  CICO-DT-24:
+    - station_name: TVO
+      province: "ON"
+      service_city: Ottawa
+      rf_channel: 24
+      latitude: 45.503056
+      longitude: -75.850278
+      coverage_distance_km: 119.5
+      rebroadcast: true
+      origin_call_sign: CICA-DT
+  CICO-DT-28:
+    - station_name: TVO
+      province: "ON"
+      service_city: Kitchener
+      rf_channel: 22
+      latitude: 43.261389
+      longitude: -80.444722
+      coverage_distance_km: 87.6
+      rebroadcast: true
+      origin_call_sign: CICA-DT
+  CICO-DT-32:
+    - station_name: TVO
+      province: "ON"
+      service_city: Windsor
+      rf_channel: 19
+      latitude: 42.153333
+      longitude: -82.953056
+      coverage_distance_km: 84.6
+      rebroadcast: true
+      origin_call_sign: CICA-DT
+  CICO-DT-53:
+    - station_name: TVO
+      province: "ON"
+      service_city: Belleville
+      rf_channel: 22
+      latitude: 44.314167
+      longitude: -77.2075
+      coverage_distance_km: 71.4
+      rebroadcast: true
+      origin_call_sign: CICA-DT
+  CICO-DT-59:
+    - station_name: TVO
+      province: "ON"
+      service_city: Chatham
+      rf_channel: 34
+      latitude: 42.449444
+      longitude: -82.083611
+      coverage_distance_km: 54.0
+      rebroadcast: true
+      origin_call_sign: CICA-DT
+  CICO-DT-9:
+    - station_name: TVO
+      province: "ON"
+      service_city: Thunder Bay
+      rf_channel: 9
+      latitude: 48.549722
+      longitude: -89.224444
+      coverage_distance_km: 81.3
+      rebroadcast: true
+      origin_call_sign: CICA-DT
+  CICO-DT-92:
+    - station_name: TVO
+      province: "ON"
+      service_city: Cloyne
+      rf_channel: 21
+      latitude: 44.88
+      longitude: -77.1975
+      coverage_distance_km: 63.0
+      rebroadcast: true
+      origin_call_sign: CICA-DT
+  CICT-DT:
+    - station_name: Global Calgary
+      province: "AB"
+      service_city: Calgary
+      rf_channel: 25
+      latitude: 51.0725
+      longitude: -114.260556
+      coverage_distance_km: 115.1
+  CIFG-DT:
+    - station_name:
+      province: "BC"
+      service_city: Prince George
+      rf_channel: 29
+      latitude: 53.913333
+      longitude: -122.454167
+      coverage_distance_km: 104.5
+  CIHF-DT:
+    - station_name: Global Halifax
+      province: "NS"
+      service_city: Halifax
+      rf_channel: 8
+      latitude: 44.650833
+      longitude: -63.656944
+      coverage_distance_km: 54.6
+  CIHF-DT-1:
+    - station_name:
+      province: "NB"
+      service_city: Fredericton
+      rf_channel: 16
+      latitude: 46.040556
+      longitude: -66.49
+      coverage_distance_km: 56.0
+  CIHF-DT-14:
+    - station_name:
+      province: "PE"
+      service_city: Charlottetown
+      rf_channel: 25
+      latitude: 46.364444
+      longitude: -63.41
+      coverage_distance_km: 48.2
+  CIHF-DT-3:
+    - station_name:
+      province: "NB"
+      service_city: Moncton
+      rf_channel: 27
+      latitude: 45.809167
+      longitude: -64.748889
+      coverage_distance_km: 113.1
+  CIHF-DT-5:
+    - station_name: Global Halifax
+      province: "NS"
+      service_city: Wolfville
+      rf_channel: 20
+      latitude: 45.044167
+      longitude: -64.355278
+      coverage_distance_km: 112.4
+      rebroadcast: true
+      origin_call_sign: CIHF-DT
+  CIHF-DT-7:
+    - station_name: Global Halifax
+      province: "NS"
+      service_city: Sydney
+      rf_channel: 27
+      latitude: 46.098056
+      longitude: -60.311944
+      coverage_distance_km: 74.5
+      rebroadcast: true
+      origin_call_sign: CIHF-DT
+  CIII-DT:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: Paris
+      rf_channel: 23
+      latitude: 43.260833
+      longitude: -80.443889
+      coverage_distance_km: 95.8
+  CIII-DT-12:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: Sault Ste Marie
+      rf_channel: 15
+      latitude: 46.597222
+      longitude: -84.281389
+      coverage_distance_km: 56.1
+      rebroadcast: true
+      origin_call_sign: CIII-DT
+  CIII-DT-13:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: Timmins
+      rf_channel: 13
+      latitude: 48.470556
+      longitude: -81.296667
+      coverage_distance_km: 93.0
+      rebroadcast: true
+      origin_call_sign: CIII-DT
+  CIII-DT-22:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: Stevenson
+      rf_channel: 33
+      latitude: 42.061389
+      longitude: -82.484722
+      coverage_distance_km: 60.0
+      rebroadcast: true
+      origin_call_sign: CIII-DT
+  CIII-DT-27:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: Peterborough
+      rf_channel: 27
+      latitude: 44.070556
+      longitude: -78.143056
+      coverage_distance_km: 130.4
+      rebroadcast: true
+      origin_call_sign: CIII-DT
+  CIII-DT-29:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: Sarnia-Oil Springs
+      rf_channel: 35
+      latitude: 42.7225
+      longitude: -82.166389
+      coverage_distance_km: 114.2
+      rebroadcast: true
+      origin_call_sign: CIII-DT
+  CIII-DT-4:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: Owen Sound
+      rf_channel: 16
+      latitude: 44.445833
+      longitude: -80.999722
+      coverage_distance_km: 86.1
+      rebroadcast: true
+      origin_call_sign: CIII-DT
+  CIII-DT-41:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: Toronto
+      rf_channel: 17
+      latitude: 43.6425
+      longitude: -79.387222
+      coverage_distance_km: 127.9
+      rebroadcast: true
+      origin_call_sign: CIII-DT
+  CIII-DT-6:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: Ottawa
+      rf_channel: 14
+      latitude: 45.503056
+      longitude: -75.850278
+      coverage_distance_km: 126.0
+      rebroadcast: true
+      origin_call_sign: CIII-DT
+  CIII-DT-7:
+    - station_name: Global Toronto
+      province: "ON"
+      service_city: Midland
+      rf_channel: 11
+      latitude: 44.970556
+      longitude: -79.7825
+      coverage_distance_km: 85.9
+      rebroadcast: true
+      origin_call_sign: CIII-DT
+  CIIT-DT:
+    - station_name: FaithTV
+      province: "MB"
+      service_city: Winnipeg
+      rf_channel: 35
+      latitude: 49.755556
+      longitude: -97.131389
+      coverage_distance_km: 68.0
+  CIMC-TV:
+    - station_name: Telile
+      province: "NS"
+      service_city: Isle Madame
+      rf_channel: 10
+      latitude: 45.513889
+      longitude: -61.015
+      coverage_distance_km: 32.1
+  CIMT-DT:
+    - station_name: CIMT/CHAU TVA
+      province: "QC"
+      service_city: Rivière-du-Loup
+      rf_channel: 9
+      latitude: 47.577222
+      longitude: -69.382222
+      coverage_distance_km: 122.1
+  CIMT-DT-1:
+    - station_name: CIMT/CHAU TVA
+      province: "NB"
+      service_city: Edmundston
+      rf_channel: 4
+      latitude: 47.387778
+      longitude: -68.316944
+      coverage_distance_km: 57.3
+      rebroadcast: true
+      origin_call_sign: CIMT-DT
+  CIMT-DT-6:
+    - station_name: CIMT/CHAU TVA
+      province: "QC"
+      service_city: Rivière-du-Loup
+      rf_channel: 13
+      latitude: 47.857778
+      longitude: -69.5525
+      coverage_distance_km: 17.6
+      rebroadcast: true
+      origin_call_sign: CIMT-DT
+  CIPA-DT:
+    - station_name: CTV Prince Albert
+      province: "SK"
+      service_city: Prince Albert
+      rf_channel: 9
+      latitude: 53.0575
+      longitude: -105.841944
+      coverage_distance_km: 81.5
+  CISA-DT:
+    - station_name: Global Lethbridge
+      province: "AB"
+      service_city: Lethbridge
+      rf_channel: 7
+      latitude: 49.779722
+      longitude: -112.871667
+      coverage_distance_km: 94.2
+  CITO-TV:
+    - station_name: CTV Northern Ontario
+      province: "ON"
+      service_city: Timmins
+      rf_channel: 3
+      latitude: 48.547222
+      longitude: -80.952222
+      coverage_distance_km: 165.6
+  CITO-TV-1:
+    - station_name:
+      province: "ON"
+      service_city: Kapuskasing
+      rf_channel: 10
+      latitude: 49.391111
+      longitude: -82.3575
+      coverage_distance_km: 59.9
+  CITS-DT:
+    - station_name: Yes TV Ontario
+      province: "ON"
+      service_city: Hamilton
+      rf_channel: 14
+      latitude: 43.303889
+      longitude: -79.961111
+      coverage_distance_km: 142.1
+  CITS-DT-1:
+    - station_name: Yes TV Ontario
+      province: "ON"
+      service_city: Ottawa
+      rf_channel: 15
+      latitude: 45.216944
+      longitude: -75.563889
+      coverage_distance_km: 79.4
+      rebroadcast: true
+      origin_call_sign: CITS-DT
+  CITS-DT-2:
+    - station_name: Yes TV Ontario
+      province: "ON"
+      service_city: London
+      rf_channel: 19
+      latitude: 42.954444
+      longitude: -81.354722
+      coverage_distance_km: 69.6
+      rebroadcast: true
+      origin_call_sign: CITS-DT
+  CITV-DT:
+    - station_name: Global Edmonton
+      province: "AB"
+      service_city: Edmonton
+      rf_channel: 13
+      latitude: 53.382778
+      longitude: -113.216944
+      coverage_distance_km: 110.0
+  CITV-DT-1:
+    - station_name: Global Edmonton
+      province: "AB"
+      service_city: Red Deer
+      rf_channel: 28
+      latitude: 52.276389
+      longitude: -113.690556
+      coverage_distance_km: 99.1
+      rebroadcast: true
+      origin_call_sign: CITV-DT
+  CITY-DT:
+    - station_name: Citytv Toronto
+      province: "ON"
+      service_city: Toronto
+      rf_channel: 18
+      latitude: 43.6425
+      longitude: -79.387222
+      coverage_distance_km: 122.3
+  CITY-DT-2:
+    - station_name: Citytv Toronto
+      province: "ON"
+      service_city: Woodstock
+      rf_channel: 31
+      latitude: 43.046111
+      longitude: -80.767778
+      coverage_distance_km: 89.0
+      rebroadcast: true
+      origin_call_sign: CITY-DT
+  CITY-DT-3:
+    - station_name: Citytv Toronto
+      province: "ON"
+      service_city: Ottawa
+      rf_channel: 17
+      latitude: 45.216944
+      longitude: -75.563889
+      coverage_distance_km: 71.5
+      rebroadcast: true
+      origin_call_sign: CITY-DT
+  CIVA-DT:
+    - station_name:
+      province: "QC"
+      service_city: Val d'Or
+      rf_channel: 12
+      latitude: 48.421389
+      longitude: -77.846667
+      coverage_distance_km: 90.3
+  CIVA-DT-1:
+    - station_name:
+      province: "QC"
+      service_city: Rouyn-Noranda
+      rf_channel: 8
+      latitude: 48.264167
+      longitude: -79.044167
+      coverage_distance_km: 92.3
+  CIVB-DT:
+    - station_name:
+      province: "QC"
+      service_city: Rimouski
+      rf_channel: 22
+      latitude: 48.467222
+      longitude: -68.210833
+      coverage_distance_km: 152.0
+  CIVB-DT-1:
+    - station_name:
+      province: "QC"
+      service_city: Grand-Fonds
+      rf_channel: 31
+      latitude: 47.779722
+      longitude: -70.152222
+      coverage_distance_km: 112.5
+  CIVC-DT:
+    - station_name:
+      province: "QC"
+      service_city: Trois-Rivières
+      rf_channel: 33
+      latitude: 46.490833
+      longitude: -72.649444
+      coverage_distance_km: 136.4
+  CIVF-DT:
+    - station_name:
+      province: "QC"
+      service_city: Baie-Trinite
+      rf_channel: 12
+      latitude: 49.391111
+      longitude: -67.470833
+      coverage_distance_km: 93.0
+  CIVG-DT:
+    - station_name:
+      province: "QC"
+      service_city: Sept-Iles
+      rf_channel: 9
+      latitude: 50.171667
+      longitude: -66.737778
+      coverage_distance_km: 89.6
+  CIVI-DT:
+    - station_name: CTV2 Vancouver Island
+      province: "BC"
+      service_city: Victoria
+      rf_channel: 28
+      latitude: 48.425
+      longitude: -123.336944
+      coverage_distance_km: 39.1
+  CIVI-DT-2:
+    - station_name:
+      province: "BC"
+      service_city: Vancouver
+      rf_channel: 17
+      latitude: 49.354444
+      longitude: -122.958333
+      coverage_distance_km: 122.8
+  CIVK-DT:
+    - station_name:
+      province: "QC"
+      service_city: Carleton
+      rf_channel: 15
+      latitude: 48.135556
+      longitude: -66.116111
+      coverage_distance_km: 134.0
+  CIVK-DT-1:
+    - station_name:
+      province: "QC"
+      service_city: Gascons
+      rf_channel: 32
+      latitude: 48.211389
+      longitude: -64.870556
+      coverage_distance_km: 107.1
+  CIVK-DT-2:
+    - station_name:
+      province: "QC"
+      service_city: Percé
+      rf_channel: 17
+      latitude: 48.527222
+      longitude: -64.243611
+      coverage_distance_km: 51.9
+  CIVK-DT-3:
+    - station_name:
+      province: "QC"
+      service_city: Gaspé
+      rf_channel: 35
+      latitude: 48.833611
+      longitude: -64.256667
+      coverage_distance_km: 60.1
+  CIVM-DT:
+    - station_name:
+      province: "QC"
+      service_city: Montréal
+      rf_channel: 26
+      latitude: 45.559444
+      longitude: -73.5525
+      coverage_distance_km: 123.0
+  CIVO-DT:
+    - station_name:
+      province: "QC"
+      service_city: Gatineau
+      rf_channel: 30
+      latitude: 45.503056
+      longitude: -75.850278
+      coverage_distance_km: 137.0
+  CIVQ-DT:
+    - station_name:
+      province: "QC"
+      service_city: Québec
+      rf_channel: 15
+      latitude: 46.8075
+      longitude: -71.216667
+      coverage_distance_km: 132.9
+  CIVS-DT:
+    - station_name:
+      province: "QC"
+      service_city: Sherbrooke
+      rf_channel: 24
+      latitude: 45.311944
+      longitude: -72.241667
+      coverage_distance_km: 130.5
+  CIVT-DT:
+    - station_name: CTV Vancouver
+      province: "BC"
+      service_city: Vancouver
+      rf_channel: 32
+      latitude: 49.354444
+      longitude: -122.958333
+      coverage_distance_km: 125.8
+  CIVV-DT:
+    - station_name:
+      province: "QC"
+      service_city: Saguenay
+      rf_channel: 8
+      latitude: 48.601111
+      longitude: -70.828889
+      coverage_distance_km: 157.7
+  CJBR-DT:
+    - station_name: ICI Bas-Saint-Laurent
+      province: "QC"
+      service_city: Rimouski
+      rf_channel: 27
+      latitude: 48.328056
+      longitude: -68.835
+      coverage_distance_km: 87.7
+  CJCB-DT:
+    - station_name: CTV Atlantic
+      province: "NS"
+      service_city: Sydney
+      rf_channel: 25
+      latitude: 46.098056
+      longitude: -60.311944
+      coverage_distance_km: 75.8
+  CJCB-TV-2:
+    - station_name: CTV Atlantic
+      province: "NS"
+      service_city: Antigonish
+      rf_channel: 9
+      latitude: 45.545833
+      longitude: -62.26
+      coverage_distance_km: 164.6
+      rebroadcast: true
+      origin_call_sign: CJCB-DT
+  CJCB-TV-6:
+    - station_name: CTV Atlantic
+      province: "NS"
+      service_city: Port Hawkesbury
+      rf_channel: 3
+      latitude: 45.628889
+      longitude: -61.326111
+      coverage_distance_km: 81.3
+      rebroadcast: true
+      origin_call_sign: CJCB-DT
+  CJCH-DT:
+    - station_name: CTV Atlantic
+      province: "NS"
+      service_city: Halifax
+      rf_channel: 15
+      latitude: 44.646389
+      longitude: -63.661111
+      coverage_distance_km: 135.8
+  CJCH-DT-7:
+    - station_name:
+      province: "NS"
+      service_city: Yarmouth
+      rf_channel: 26
+      latitude: 43.916111
+      longitude: -66.089722
+      coverage_distance_km: 41.8
+  CJCH-TV-1:
+    - station_name:
+      province: "NS"
+      service_city: Canning
+      rf_channel: 10
+      latitude: 45.203333
+      longitude: -64.400833
+      coverage_distance_km: 98.3
+  CJCO-DT:
+    - station_name: Omni Television
+      province: "AB"
+      service_city: Calgary
+      rf_channel: 34
+      latitude: 51.0725
+      longitude: -114.260556
+      coverage_distance_km: 105.5
+  CJDC-TV:
+    - station_name: CJDC-TV
+      province: "BC"
+      service_city: Dawson Creek
+      rf_channel: 5
+      latitude: 55.729444
+      longitude: -120.444444
+      coverage_distance_km: 109.7
+  CJDC-TV-1:
+    - station_name:
+      province: "BC"
+      service_city: Fort St John
+      rf_channel: 9
+      latitude: 56.279167
+      longitude: -121.044444
+      coverage_distance_km: 47.2
+  CJDC-TV-2:
+    - station_name:
+      province: "BC"
+      service_city: Bullhead Mountain
+      rf_channel: 8
+      latitude: 56.044722
+      longitude: -122.133056
+      coverage_distance_km:
+  CJEO-DT:
+    - station_name: Omni Television
+      province: "AB"
+      service_city: Edmonton
+      rf_channel: 16
+      latitude: 53.531944
+      longitude: -113.781389
+      coverage_distance_km: 101.9
+  CJIL-DT:
+    - station_name: Miracle Channel
+      province: "AB"
+      service_city: Lethbridge
+      rf_channel: 17
+      latitude: 49.779722
+      longitude: -112.871667
+      coverage_distance_km: 55.1
+  CJMT-DT:
+    - station_name: Omni Television
+      province: "ON"
+      service_city: Toronto
+      rf_channel: 26
+      latitude: 43.6425
+      longitude: -79.387222
+      coverage_distance_km: 95.2
+  CJMT-DT-1:
+    - station_name: Omni Television
+      province: "ON"
+      service_city: London
+      rf_channel: 20
+      latitude: 42.954444
+      longitude: -81.354722
+      coverage_distance_km: 77.2
+      rebroadcast: true
+      origin_call_sign: CJMT-DT
+  CJMT-DT-2:
+    - station_name: Omni Television
+      province: "ON"
+      service_city: Ottawa
+      rf_channel: 20
+      latitude: 45.216944
+      longitude: -75.563889
+      coverage_distance_km: 74.0
+      rebroadcast: true
+      origin_call_sign: CJMT-DT
+  CJNT-DT:
+    - station_name: Citytv Montreal
+      province: "QC"
+      service_city: Montréal
+      rf_channel: 17
+      latitude: 45.505
+      longitude: -73.591111
+      coverage_distance_km: 54.0
+  CJOH-DT:
+    - station_name: CTV Ottawa
+      province: "ON"
+      service_city: Ottawa
+      rf_channel: 16
+      latitude: 45.503056
+      longitude: -75.850278
+      coverage_distance_km: 119.6
+  CJON-DT:
+    - station_name: NTV
+      province: "NL"
+      service_city: St. John's
+      rf_channel: 21
+      latitude: 47.525556
+      longitude: -52.713333
+      coverage_distance_km: 142.8
+  CJPM-DT:
+    - station_name: TVA
+      province: "QC"
+      service_city: Saguenay
+      rf_channel: 24
+      latitude: 48.407778
+      longitude: -71.084444
+      coverage_distance_km: 105.6
+  CKAL-DT:
+    - station_name: Citytv Calgary
+      province: "AB"
+      service_city: Calgary
+      rf_channel: 20
+      latitude: 51.0725
+      longitude: -114.260556
+      coverage_distance_km: 140.0
+  CKAL-DT-1:
+    - station_name:
+      province: "AB"
+      service_city: Lethbridge
+      rf_channel: 29
+      latitude: 49.6825
+      longitude: -112.927222
+      coverage_distance_km: 78.9
+  CKCK-DT:
+    - station_name: CTV Regina
+      province: "SK"
+      service_city: Regina
+      rf_channel: 8
+      latitude: 50.449722
+      longitude: -104.501389
+      coverage_distance_km: 101.8
+  CKCO-DT:
+    - station_name: CTV Kitchener
+      province: "ON"
+      service_city: Kitchener
+      rf_channel: 13
+      latitude: 43.404167
+      longitude: -80.634444
+      coverage_distance_km: 104.1
+  CKCS-DT:
+    - station_name: Yes TV Calgary
+      province: "AB"
+      service_city: Calgary
+      rf_channel: 32
+      latitude: 51.060278
+      longitude: -114.171389
+      coverage_distance_km: 96.5
+  CKCW-DT:
+    - station_name: CTV Atlantic
+      province: "NB"
+      service_city: Moncton
+      rf_channel: 29
+      latitude: 45.851944
+      longitude: -64.8125
+      coverage_distance_km: 144.9
+  CKCW-DT-1:
+    - station_name: CTV Atlantic
+      province: "PE"
+      service_city: Charlottetown
+      rf_channel: 8
+      latitude: 46.266944
+      longitude: -63.341111
+      coverage_distance_km: 73.1
+      rebroadcast: true
+      origin_call_sign: CKCW-DT
+  CKEM-DT:
+    - station_name: Citytv Edmonton
+      province: "AB"
+      service_city: Edmonton
+      rf_channel: 17
+      latitude: 53.531944
+      longitude: -113.781389
+      coverage_distance_km: 126.3
+  CKEM-DT-1:
+    - station_name:
+      province: "AB"
+      service_city: Red Deer
+      rf_channel: 15
+      latitude: 52.236111
+      longitude: -113.648889
+      coverage_distance_km: 72.4
+  CKES-DT:
+    - station_name: Yes TV Edmonton
+      province: "AB"
+      service_city: Edmonton
+      rf_channel: 30
+      latitude: 53.463056
+      longitude: -113.335278
+      coverage_distance_km: 82.6
+  CKLT-DT:
+    - station_name: CTV Atlantic
+      province: "NB"
+      service_city: Saint John
+      rf_channel: 9
+      latitude: 45.4775
+      longitude: -66.233056
+      coverage_distance_km: 102.2
+  CKLT-TV-1:
+    - station_name: CTV Atlantic
+      province: "NB"
+      service_city: Florenceville
+      rf_channel: 3
+      latitude: 46.420278
+      longitude: -67.559444
+      coverage_distance_km: 135.0
+      rebroadcast: true
+      origin_call_sign: CKLT-DT
+  CKMI-DT:
+    - station_name: Global Montreal
+      province: "QC"
+      service_city: Québec
+      rf_channel: 20
+      latitude: 46.822778
+      longitude: -71.495278
+      coverage_distance_km: 87.7
+  CKMI-DT-1:
+    - station_name:
+      province: "QC"
+      service_city: Montréal
+      rf_channel: 15
+      latitude: 45.505556
+      longitude: -73.591667
+      coverage_distance_km: 85.0
+  CKMI-DT-2:
+    - station_name:
+      province: "QC"
+      service_city: Sherbrooke
+      rf_channel: 10
+      latitude: 45.311944
+      longitude: -72.241667
+      coverage_distance_km: 73.7
+  CKND-DT:
+    - station_name: Global Winnipeg
+      province: "MB"
+      service_city: Winnipeg
+      rf_channel: 19
+      latitude: 49.895556
+      longitude: -97.139444
+      coverage_distance_km: 57.8
+  CKND-DT-2:
+    - station_name:
+      province: "MB"
+      service_city: Minnedosa
+      rf_channel: 9
+      latitude: 50.283333
+      longitude: -100.110833
+      coverage_distance_km: 124.1
+  CKNY-DT:
+    - station_name: CTV Northern Ontario
+      province: "ON"
+      service_city: North Bay
+      rf_channel: 12
+      latitude: 46.063056
+      longitude: -79.435278
+      coverage_distance_km: 93.5
+  CKPG-TV:
+    - station_name: CKPG TV
+      province: "BC"
+      service_city: Prince George
+      rf_channel: 2
+      latitude: 54.046389
+      longitude: -122.893056
+      coverage_distance_km: 118.5
+  CKPG-TV-1:
+    - station_name: CKPG TV
+      province: "BC"
+      service_city: Hixon
+      rf_channel: 10
+      latitude: 53.478611
+      longitude: -122.633333
+      coverage_distance_km: 39.9
+      rebroadcast: true
+      origin_call_sign: CKPG-TV
+  CKPG-TV-4:
+    - station_name: CKPG TV
+      province: "BC"
+      service_city: Mackenzie
+      rf_channel: 6
+      latitude: 55.031111
+      longitude: -122.895556
+      coverage_distance_km:
+      rebroadcast: true
+      origin_call_sign: CKPG-TV
+  CKPG-TV-5:
+    - station_name: CKPG TV
+      province: "BC"
+      service_city: Quesnel
+      rf_channel: 13
+      latitude: 52.883333
+      longitude: -122.336111
+      coverage_distance_km:
+      rebroadcast: true
+      origin_call_sign: CKPG-TV
+  CKPR-DT:
+    - station_name: CKPR Thunder Bay
+      province: "ON"
+      service_city: Thunder Bay
+      rf_channel: 2
+      latitude: 48.524167
+      longitude: -89.114722
+      coverage_distance_km: 93.4
+  CKSH-DT:
+    - station_name: ICI Estrie
+      province: "QC"
+      service_city: Sherbrooke
+      rf_channel: 13
+      latitude: 45.311944
+      longitude: -72.241667
+      coverage_distance_km: 103.5
+  CKTM-DT:
+    - station_name: ICI Mauricie–Centre-du-Québec
+      province: "QC"
+      service_city: Trois-Rivières
+      rf_channel: 28
+      latitude: 46.501944
+      longitude: -72.636111
+      coverage_distance_km: 100.1
+  CKTN-DT:
+    - station_name: Global BC
+      province: "BC"
+      service_city: Trail
+      rf_channel: 8
+      latitude: 49.091667
+      longitude: -117.820556
+      coverage_distance_km: 62.8
+      rebroadcast: true
+      origin_call_sign: CHAN-DT
+  CKTV-DT:
+    - station_name: ICI Saguenay–Lac-Saint-Jean
+      province: "QC"
+      service_city: Saguenay
+      rf_channel: 12
+      latitude: 48.601111
+      longitude: -70.828889
+      coverage_distance_km: 103.9
+  CKVP-DT:
+    - station_name:
+      province: "ON"
+      service_city: Fonthill
+      rf_channel: 29
+      latitude: 43.051389
+      longitude: -79.300278
+      coverage_distance_km: 47.3
+  CKVR-DT:
+    - station_name: CTV2 Barrie
+      province: "ON"
+      service_city: Barrie
+      rf_channel: 9
+      latitude: 44.35
+      longitude: -79.697222
+      coverage_distance_km: 88.1
+  CKVU-DT:
+    - station_name: Citytv Vancouver
+      province: "BC"
+      service_city: Vancouver
+      rf_channel: 33
+      latitude: 49.353611
+      longitude: -122.956389
+      coverage_distance_km: 94.1
+  CKVU-DT-2:
+    - station_name: Citytv Vancouver
+      province: "BC"
+      service_city: Victoria
+      rf_channel: 27
+      latitude: 48.425
+      longitude: -123.336944
+      coverage_distance_km: 44.9
+      rebroadcast: true
+      origin_call_sign: CKVU-DT
+  CKWH-TV:
+    - station_name:
+      province: "YT"
+      service_city: Whitehorse
+      rf_channel: 9
+      latitude: 60.728333
+      longitude: -135.055
+      coverage_distance_km: 4.4
+  CKWS-DT:
+    - station_name: Global Kingston; CKWS News on Global Kingston
+      province: "ON"
+      service_city: Kingston
+      rf_channel: 11
+      latitude: 44.167222
+      longitude: -76.4275
+      coverage_distance_km: 89.9
+  CKWS-DT-1:
+    - station_name:
+      province: "ON"
+      service_city: Brighton
+      rf_channel: 23
+      latitude: 44.044444
+      longitude: -77.793056
+      coverage_distance_km: 35.1
+  CKY-DT:
+    - station_name: CTV Winnipeg
+      province: "MB"
+      service_city: Winnipeg
+      rf_channel: 7
+      latitude: 49.58
+      longitude: -97.168056
+      coverage_distance_km: 114.8

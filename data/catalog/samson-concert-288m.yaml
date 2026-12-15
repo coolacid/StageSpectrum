@@ -1,0 +1,663 @@
+schema_version: 1
+id: samson.concert-288m
+manufacturer: Samson
+model: Concert 288m
+purposes:
+  - mic
+  - instrument
+band_class: UHF
+source_notes: 'Groups K and D transcribed from Samson Concert 288m Owner’s Manual, Channel Plans (page 14): https://storage.googleapis.com/samson-production/uploads/documents/Concert288M_OM_EN_V1.2.pdf. Groups G (863–865 MHz) and L (823–832 MHz) are also transcribed. The source text for L channel 11 reads 836.825 MHz, outside the stated band; it is omitted pending visual confirmation. Provisional occupied bandwidth default: 200 kHz.'
+channel_programming:
+  receiver_steps:
+    - Hold SCAN on the AR299m receiver for more than 2 seconds to scan for a channel; the receiver then enters IR SET and sends the selected channel.
+    - To choose manually, hold SCAN for more than 10 seconds, select the channel, then use IR SET to send it.
+  transmitter_steps:
+    - The transmitter receives its channel through the receiver's IR SET procedure; there is no separate channel selection step.
+  synchronization_direction: receiver_to_transmitter
+  synchronization_steps:
+    - Open or expose the transmitter's IR window and point it at the receiver's IR window during IR SET.
+    - Keep the units aligned until the receiver completes the IR transfer.
+  source_url: https://storage.googleapis.com/samson-production/uploads/documents/Concert288M_OM_EN_V1.2.pdf
+frequency_bands:
+  - code: K
+    ranges_mhz:
+      -   - 470.0
+          - 494.0
+    channels:
+      - code: '00'
+        frequency_mhz: 470.125
+      - code: '01'
+        frequency_mhz: 470.35
+      - code: '02'
+        frequency_mhz: 470.575
+      - code: '03'
+        frequency_mhz: 470.8
+      - code: '04'
+        frequency_mhz: 471.025
+      - code: '05'
+        frequency_mhz: 471.25
+      - code: '06'
+        frequency_mhz: 471.475
+      - code: '07'
+        frequency_mhz: 471.7
+      - code: 08
+        frequency_mhz: 471.925
+      - code: 09
+        frequency_mhz: 472.15
+      - code: '10'
+        frequency_mhz: 472.375
+      - code: '11'
+        frequency_mhz: 472.6
+      - code: '12'
+        frequency_mhz: 472.825
+      - code: '13'
+        frequency_mhz: 473.05
+      - code: '14'
+        frequency_mhz: 473.275
+      - code: '15'
+        frequency_mhz: 473.5
+      - code: '16'
+        frequency_mhz: 473.725
+      - code: '17'
+        frequency_mhz: 473.95
+      - code: '18'
+        frequency_mhz: 474.175
+      - code: '19'
+        frequency_mhz: 474.4
+      - code: '20'
+        frequency_mhz: 474.625
+      - code: '21'
+        frequency_mhz: 474.85
+      - code: '22'
+        frequency_mhz: 475.075
+      - code: '23'
+        frequency_mhz: 475.3
+      - code: '24'
+        frequency_mhz: 475.525
+      - code: '25'
+        frequency_mhz: 475.75
+      - code: '26'
+        frequency_mhz: 475.975
+      - code: '27'
+        frequency_mhz: 476.2
+      - code: '28'
+        frequency_mhz: 476.425
+      - code: '29'
+        frequency_mhz: 476.65
+      - code: '30'
+        frequency_mhz: 476.875
+      - code: '31'
+        frequency_mhz: 477.1
+      - code: '32'
+        frequency_mhz: 477.325
+      - code: '33'
+        frequency_mhz: 477.55
+      - code: '34'
+        frequency_mhz: 477.775
+      - code: '35'
+        frequency_mhz: 478.0
+      - code: '36'
+        frequency_mhz: 478.225
+      - code: '37'
+        frequency_mhz: 478.45
+      - code: '38'
+        frequency_mhz: 478.675
+      - code: '39'
+        frequency_mhz: 478.9
+      - code: '40'
+        frequency_mhz: 479.125
+      - code: '41'
+        frequency_mhz: 479.35
+      - code: '42'
+        frequency_mhz: 479.575
+      - code: '43'
+        frequency_mhz: 479.8
+      - code: '44'
+        frequency_mhz: 480.025
+      - code: '45'
+        frequency_mhz: 480.25
+      - code: '46'
+        frequency_mhz: 480.475
+      - code: '47'
+        frequency_mhz: 480.7
+      - code: '48'
+        frequency_mhz: 480.925
+      - code: '49'
+        frequency_mhz: 481.15
+      - code: '50'
+        frequency_mhz: 481.375
+      - code: '51'
+        frequency_mhz: 481.6
+      - code: '52'
+        frequency_mhz: 481.825
+      - code: '53'
+        frequency_mhz: 482.05
+      - code: '54'
+        frequency_mhz: 482.275
+      - code: '55'
+        frequency_mhz: 482.5
+      - code: '56'
+        frequency_mhz: 482.725
+      - code: '57'
+        frequency_mhz: 482.95
+      - code: '58'
+        frequency_mhz: 483.175
+      - code: '59'
+        frequency_mhz: 483.4
+      - code: '60'
+        frequency_mhz: 483.625
+      - code: '61'
+        frequency_mhz: 483.85
+      - code: '62'
+        frequency_mhz: 484.075
+      - code: '63'
+        frequency_mhz: 484.3
+      - code: '64'
+        frequency_mhz: 484.525
+      - code: '65'
+        frequency_mhz: 484.75
+      - code: '66'
+        frequency_mhz: 484.975
+      - code: '67'
+        frequency_mhz: 485.2
+      - code: '68'
+        frequency_mhz: 485.425
+      - code: '69'
+        frequency_mhz: 485.65
+      - code: '70'
+        frequency_mhz: 485.875
+      - code: '71'
+        frequency_mhz: 486.1
+      - code: '72'
+        frequency_mhz: 486.325
+      - code: '73'
+        frequency_mhz: 486.55
+      - code: '74'
+        frequency_mhz: 486.775
+      - code: '75'
+        frequency_mhz: 487.0
+      - code: '76'
+        frequency_mhz: 487.225
+      - code: '77'
+        frequency_mhz: 487.45
+      - code: '78'
+        frequency_mhz: 487.675
+      - code: '79'
+        frequency_mhz: 487.9
+      - code: '80'
+        frequency_mhz: 488.125
+      - code: '81'
+        frequency_mhz: 488.35
+      - code: '82'
+        frequency_mhz: 488.575
+      - code: '83'
+        frequency_mhz: 488.8
+      - code: '84'
+        frequency_mhz: 489.025
+      - code: '85'
+        frequency_mhz: 489.25
+      - code: '86'
+        frequency_mhz: 489.475
+      - code: '87'
+        frequency_mhz: 489.7
+      - code: '88'
+        frequency_mhz: 489.925
+      - code: '89'
+        frequency_mhz: 490.15
+      - code: '90'
+        frequency_mhz: 490.375
+      - code: '91'
+        frequency_mhz: 490.6
+      - code: '92'
+        frequency_mhz: 490.825
+      - code: '93'
+        frequency_mhz: 491.05
+      - code: '94'
+        frequency_mhz: 491.275
+      - code: '95'
+        frequency_mhz: 491.5
+      - code: '96'
+        frequency_mhz: 491.725
+      - code: '97'
+        frequency_mhz: 491.95
+      - code: '98'
+        frequency_mhz: 492.175
+      - code: '99'
+        frequency_mhz: 492.4
+  - code: D
+    ranges_mhz:
+      -   - 542.0
+          - 566.0
+    channels:
+      - code: '00'
+        frequency_mhz: 542.125
+      - code: '01'
+        frequency_mhz: 542.35
+      - code: '02'
+        frequency_mhz: 542.575
+      - code: '03'
+        frequency_mhz: 542.8
+      - code: '04'
+        frequency_mhz: 543.025
+      - code: '05'
+        frequency_mhz: 543.25
+      - code: '06'
+        frequency_mhz: 543.475
+      - code: '07'
+        frequency_mhz: 543.7
+      - code: 08
+        frequency_mhz: 543.925
+      - code: 09
+        frequency_mhz: 544.15
+      - code: '10'
+        frequency_mhz: 544.375
+      - code: '11'
+        frequency_mhz: 544.6
+      - code: '12'
+        frequency_mhz: 544.825
+      - code: '13'
+        frequency_mhz: 545.05
+      - code: '14'
+        frequency_mhz: 545.275
+      - code: '15'
+        frequency_mhz: 545.5
+      - code: '16'
+        frequency_mhz: 545.725
+      - code: '17'
+        frequency_mhz: 545.95
+      - code: '18'
+        frequency_mhz: 546.175
+      - code: '19'
+        frequency_mhz: 546.4
+      - code: '20'
+        frequency_mhz: 546.625
+      - code: '21'
+        frequency_mhz: 546.85
+      - code: '22'
+        frequency_mhz: 547.075
+      - code: '23'
+        frequency_mhz: 547.3
+      - code: '24'
+        frequency_mhz: 547.525
+      - code: '25'
+        frequency_mhz: 547.75
+      - code: '26'
+        frequency_mhz: 547.975
+      - code: '27'
+        frequency_mhz: 548.2
+      - code: '28'
+        frequency_mhz: 548.425
+      - code: '29'
+        frequency_mhz: 548.65
+      - code: '30'
+        frequency_mhz: 548.875
+      - code: '31'
+        frequency_mhz: 549.1
+      - code: '32'
+        frequency_mhz: 549.325
+      - code: '33'
+        frequency_mhz: 549.55
+      - code: '34'
+        frequency_mhz: 549.775
+      - code: '35'
+        frequency_mhz: 550.0
+      - code: '36'
+        frequency_mhz: 550.225
+      - code: '37'
+        frequency_mhz: 550.45
+      - code: '38'
+        frequency_mhz: 550.675
+      - code: '39'
+        frequency_mhz: 550.9
+      - code: '40'
+        frequency_mhz: 551.125
+      - code: '41'
+        frequency_mhz: 551.35
+      - code: '42'
+        frequency_mhz: 551.575
+      - code: '43'
+        frequency_mhz: 551.8
+      - code: '44'
+        frequency_mhz: 552.025
+      - code: '45'
+        frequency_mhz: 552.25
+      - code: '46'
+        frequency_mhz: 552.475
+      - code: '47'
+        frequency_mhz: 552.7
+      - code: '48'
+        frequency_mhz: 552.925
+      - code: '49'
+        frequency_mhz: 553.15
+      - code: '50'
+        frequency_mhz: 553.375
+      - code: '51'
+        frequency_mhz: 553.6
+      - code: '52'
+        frequency_mhz: 553.825
+      - code: '53'
+        frequency_mhz: 554.05
+      - code: '54'
+        frequency_mhz: 554.275
+      - code: '55'
+        frequency_mhz: 554.5
+      - code: '56'
+        frequency_mhz: 554.725
+      - code: '57'
+        frequency_mhz: 554.95
+      - code: '58'
+        frequency_mhz: 555.175
+      - code: '59'
+        frequency_mhz: 555.4
+      - code: '60'
+        frequency_mhz: 555.625
+      - code: '61'
+        frequency_mhz: 555.85
+      - code: '62'
+        frequency_mhz: 556.075
+      - code: '63'
+        frequency_mhz: 556.3
+      - code: '64'
+        frequency_mhz: 556.525
+      - code: '65'
+        frequency_mhz: 556.75
+      - code: '66'
+        frequency_mhz: 556.975
+      - code: '67'
+        frequency_mhz: 557.2
+      - code: '68'
+        frequency_mhz: 557.425
+      - code: '69'
+        frequency_mhz: 557.65
+      - code: '70'
+        frequency_mhz: 557.875
+      - code: '71'
+        frequency_mhz: 558.1
+      - code: '72'
+        frequency_mhz: 558.325
+      - code: '73'
+        frequency_mhz: 558.55
+      - code: '74'
+        frequency_mhz: 558.775
+      - code: '75'
+        frequency_mhz: 559.0
+      - code: '76'
+        frequency_mhz: 559.225
+      - code: '77'
+        frequency_mhz: 559.45
+      - code: '78'
+        frequency_mhz: 559.675
+      - code: '79'
+        frequency_mhz: 559.9
+      - code: '80'
+        frequency_mhz: 560.125
+      - code: '81'
+        frequency_mhz: 560.35
+      - code: '82'
+        frequency_mhz: 560.575
+      - code: '83'
+        frequency_mhz: 560.8
+      - code: '84'
+        frequency_mhz: 561.025
+      - code: '85'
+        frequency_mhz: 561.25
+      - code: '86'
+        frequency_mhz: 561.475
+      - code: '87'
+        frequency_mhz: 561.7
+      - code: '88'
+        frequency_mhz: 561.925
+      - code: '89'
+        frequency_mhz: 562.15
+      - code: '90'
+        frequency_mhz: 562.375
+      - code: '91'
+        frequency_mhz: 562.6
+      - code: '92'
+        frequency_mhz: 562.825
+      - code: '93'
+        frequency_mhz: 563.05
+      - code: '94'
+        frequency_mhz: 563.275
+      - code: '95'
+        frequency_mhz: 563.5
+      - code: '96'
+        frequency_mhz: 563.725
+      - code: '97'
+        frequency_mhz: 563.95
+      - code: '98'
+        frequency_mhz: 564.175
+      - code: '99'
+        frequency_mhz: 564.4
+  - code: G
+    ranges_mhz:
+      -   - 863.0
+          - 865.0
+    channels:
+      - code: '00'
+        frequency_mhz: 863.05
+      - code: '01'
+        frequency_mhz: 863.55
+      - code: '02'
+        frequency_mhz: 863.75
+      - code: '03'
+        frequency_mhz: 864.05
+      - code: '04'
+        frequency_mhz: 864.25
+      - code: '05'
+        frequency_mhz: 864.55
+      - code: '06'
+        frequency_mhz: 864.75
+      - code: '07'
+        frequency_mhz: 864.95
+      - code: 08
+        frequency_mhz: 863.1
+      - code: 09
+        frequency_mhz: 863.6
+      - code: '10'
+        frequency_mhz: 863.8
+      - code: '11'
+        frequency_mhz: 864.1
+      - code: '12'
+        frequency_mhz: 864.3
+      - code: '13'
+        frequency_mhz: 864.6
+      - code: '14'
+        frequency_mhz: 864.8
+      - code: '15'
+        frequency_mhz: 863.3
+      - code: '16'
+        frequency_mhz: 863.15
+      - code: '17'
+        frequency_mhz: 863.65
+      - code: '18'
+        frequency_mhz: 863.85
+      - code: '19'
+        frequency_mhz: 864.15
+      - code: '20'
+        frequency_mhz: 864.35
+      - code: '21'
+        frequency_mhz: 864.65
+      - code: '22'
+        frequency_mhz: 864.85
+      - code: '23'
+        frequency_mhz: 863.35
+      - code: '24'
+        frequency_mhz: 863.2
+      - code: '25'
+        frequency_mhz: 863.7
+      - code: '26'
+        frequency_mhz: 863.9
+      - code: '27'
+        frequency_mhz: 864.2
+      - code: '28'
+        frequency_mhz: 864.4
+      - code: '29'
+        frequency_mhz: 864.7
+      - code: '30'
+        frequency_mhz: 864.9
+      - code: '31'
+        frequency_mhz: 863.4
+  - code: L
+    ranges_mhz:
+      -   - 823.0
+          - 832.0
+    channels:
+      - code: '00'
+        frequency_mhz: 823.125
+      - code: '01'
+        frequency_mhz: 824.125
+      - code: '02'
+        frequency_mhz: 825.325
+      - code: '03'
+        frequency_mhz: 826.725
+      - code: '04'
+        frequency_mhz: 827.925
+      - code: '05'
+        frequency_mhz: 828.325
+      - code: '06'
+        frequency_mhz: 829.7
+      - code: '07'
+        frequency_mhz: 830.8
+      - code: 08
+        frequency_mhz: 823.225
+      - code: 09
+        frequency_mhz: 824.225
+      - code: '10'
+        frequency_mhz: 825.425
+      - code: '12'
+        frequency_mhz: 828.025
+      - code: '13'
+        frequency_mhz: 828.425
+      - code: '14'
+        frequency_mhz: 829.8
+      - code: '15'
+        frequency_mhz: 830.9
+      - code: '16'
+        frequency_mhz: 823.325
+      - code: '17'
+        frequency_mhz: 824.325
+      - code: '18'
+        frequency_mhz: 825.525
+      - code: '19'
+        frequency_mhz: 826.925
+      - code: '20'
+        frequency_mhz: 828.125
+      - code: '21'
+        frequency_mhz: 828.525
+      - code: '22'
+        frequency_mhz: 829.9
+      - code: '23'
+        frequency_mhz: 831.0
+      - code: '24'
+        frequency_mhz: 823.425
+      - code: '25'
+        frequency_mhz: 824.425
+      - code: '26'
+        frequency_mhz: 825.625
+      - code: '27'
+        frequency_mhz: 827.025
+      - code: '28'
+        frequency_mhz: 828.225
+      - code: '29'
+        frequency_mhz: 828.625
+      - code: '30'
+        frequency_mhz: 830.0
+      - code: '31'
+        frequency_mhz: 831.1
+      - code: '32'
+        frequency_mhz: 823.525
+      - code: '33'
+        frequency_mhz: 824.525
+      - code: '34'
+        frequency_mhz: 825.725
+      - code: '35'
+        frequency_mhz: 827.125
+      - code: '36'
+        frequency_mhz: 828.325
+      - code: '37'
+        frequency_mhz: 828.725
+      - code: '38'
+        frequency_mhz: 830.1
+      - code: '39'
+        frequency_mhz: 831.2
+      - code: '40'
+        frequency_mhz: 823.625
+      - code: '41'
+        frequency_mhz: 824.625
+      - code: '42'
+        frequency_mhz: 825.825
+      - code: '43'
+        frequency_mhz: 827.225
+      - code: '44'
+        frequency_mhz: 828.425
+      - code: '45'
+        frequency_mhz: 828.825
+      - code: '46'
+        frequency_mhz: 830.2
+      - code: '47'
+        frequency_mhz: 831.3
+      - code: '48'
+        frequency_mhz: 823.725
+      - code: '49'
+        frequency_mhz: 824.725
+      - code: '50'
+        frequency_mhz: 825.925
+      - code: '51'
+        frequency_mhz: 827.325
+      - code: '52'
+        frequency_mhz: 828.525
+      - code: '53'
+        frequency_mhz: 828.925
+      - code: '54'
+        frequency_mhz: 830.3
+      - code: '55'
+        frequency_mhz: 831.4
+      - code: '56'
+        frequency_mhz: 823.825
+      - code: '57'
+        frequency_mhz: 824.825
+      - code: '58'
+        frequency_mhz: 826.025
+      - code: '59'
+        frequency_mhz: 827.425
+      - code: '60'
+        frequency_mhz: 828.625
+      - code: '61'
+        frequency_mhz: 829.025
+      - code: '62'
+        frequency_mhz: 830.4
+      - code: '63'
+        frequency_mhz: 831.5
+      - code: '64'
+        frequency_mhz: 823.925
+      - code: '65'
+        frequency_mhz: 824.925
+      - code: '66'
+        frequency_mhz: 826.125
+      - code: '67'
+        frequency_mhz: 827.525
+      - code: '68'
+        frequency_mhz: 828.725
+      - code: '69'
+        frequency_mhz: 829.125
+      - code: '70'
+        frequency_mhz: 830.5
+      - code: '71'
+        frequency_mhz: 831.6
+      - code: '72'
+        frequency_mhz: 824.025
+      - code: '73'
+        frequency_mhz: 825.025
+      - code: '74'
+        frequency_mhz: 826.225
+      - code: '75'
+        frequency_mhz: 827.625
+      - code: '76'
+        frequency_mhz: 828.825
+      - code: '77'
+        frequency_mhz: 829.225
+      - code: '78'
+        frequency_mhz: 830.6
+      - code: '79'
+        frequency_mhz: 831.7

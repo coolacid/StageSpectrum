@@ -36,8 +36,13 @@ void BandPlanWidget::setPlan(double minMHz, double maxMHz, const QString &title,
     m_minMHz = minMHz;
     m_maxMHz = maxMHz > minMHz ? maxMHz : minMHz + 1.0;
     if (std::abs(oldMinMHz - m_minMHz) > 1e-9 || std::abs(oldMaxMHz - m_maxMHz) > 1e-9) {
+        const double oldFullSpan = oldMaxMHz - oldMinMHz;
+        const double oldViewSpan = m_viewMaxMHz - m_viewMinMHz;
+        const double span = oldFullSpan > 0.0 && oldViewSpan < oldFullSpan * 0.999
+            ? std::min(oldViewSpan, m_maxMHz - m_minMHz) : m_maxMHz - m_minMHz;
         m_viewMinMHz = m_minMHz;
-        m_viewMaxMHz = m_maxMHz;
+        m_viewMaxMHz = m_minMHz + span;
+        m_selectedAssignmentIndex = -1;
     }
     for (int i = 0; i < assignments.size(); ++i) {
         const auto &assignment = assignments[i];
@@ -70,6 +75,14 @@ void BandPlanWidget::setRestrictedRegions(const QVector<QPair<double, double>> &
 void BandPlanWidget::setSelectedAssignmentIndex(int index) {
     if (m_selectedAssignmentIndex == index) return;
     m_selectedAssignmentIndex = index;
+    for (const auto &item : m_items) if (item.assignmentIndex == index) {
+        const double span = m_viewMaxMHz - m_viewMinMHz;
+        if (span < (m_maxMHz - m_minMHz) * 0.999) {
+            m_viewMinMHz = std::clamp(item.centerMHz - span / 2.0, m_minMHz, m_maxMHz - span);
+            m_viewMaxMHz = m_viewMinMHz + span;
+        }
+        break;
+    }
     update();
 }
 

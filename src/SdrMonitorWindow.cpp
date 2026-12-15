@@ -79,10 +79,12 @@ public:
     }
 
     void setFrequencySpan(double centerHz, double sampleRateHz) {
+        const double previousSpan = m_viewSpanHz;
+        const bool zoomed = m_viewSpanHz < m_sampleRateHz * 0.999;
         m_centerHz = centerHz;
         m_sampleRateHz = sampleRateHz;
         m_viewCenterHz = centerHz;
-        m_viewSpanHz = sampleRateHz;
+        m_viewSpanHz = zoomed ? std::min(previousSpan, sampleRateHz) : sampleRateHz;
         update();
     }
     bool containsFrequency(double frequencyHz) const {

@@ -4,6 +4,10 @@ StageSpectrum helps live production teams coordinate wireless microphones and in
 
 This is an early prototype. Assignments are entered manually; the app currently detects direct occupied-bandwidth overlaps but does not propose a conflict-free plan. Near-channel spacing and intermodulation checks are not implemented. Included regional data is an incomplete screening aid, not a complete assessment of legal frequency availability. Architecture decisions describe intended behavior, and planned work is tracked in [TODO](TODO.md).
 
+## AI-assisted development and disclaimer
+
+StageSpectrum was built with substantial assistance from AI coding tools. It is an early prototype and may contain bugs, incorrect catalog entries, incomplete regulatory data, or unsafe behavior. It is provided “as is,” without promises or warranties of any kind. Verify the code and data before relying on them, especially for RF coordination, equipment operation, or regulatory decisions.
+
 ## Build on Linux
 
 You need CMake 3.21 or newer, a C++20 compiler, Qt 6.4 or newer (Widgets), yaml-cpp, SQLite 3, and SoapySDR development files. For example, on Debian or Ubuntu, install the packages below (package availability and Qt versions depend on your distribution):

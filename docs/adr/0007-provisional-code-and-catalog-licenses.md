@@ -1,6 +1,6 @@
 # ADR 0007: Provisional code and RF catalog licenses
 
-- **Status:** Provisional; revisit before publishing
+- **Status:** Provisional; review before the first release
 - **Date:** 2026-12-13
 
 ## Context
@@ -11,7 +11,7 @@ The project should be open source and encourage companies and other users to sha
 
 - Provisionally license application code under AGPL-3.0-or-later.
 - Provisionally license project-authored RF catalog data under CC BY-SA 4.0, provided the project has the rights to apply that license to the data.
-- Revisit both decisions before publishing the project or accepting catalog contributions.
+- Revisit both decisions before publishing a release or accepting catalog contributions. These proposals are not final licenses, and no license files have been added yet.
 
 These licenses encourage reciprocal sharing in specified cases but do not require a contributor to submit changes as a pull request to the upstream project.
 

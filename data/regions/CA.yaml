@@ -3,11 +3,20 @@ country_name: Canada
 coverage_note: >-
   Initial national restrictions only. Local TV-channel availability, licensing,
   protected services, power limits, and other frequency-specific conditions are
-  not yet represented. Use current ISED rules and local coordination before operation.
+  not yet represented. ISED's 600 MHz bulletin distinguishes licence-exempt operation
+  from existing licensed operation that could continue until mobile-service deployment
+  and relocation notice. The app does not model licence status or deployment-specific
+  authorization and therefore marks these ranges restricted as a conservative screen.
+  Confirm current ISED rules and authorization before operation.
 rules:
   - id: ca.600mhz-mobile-services
-    label: 600 MHz mobile service spectrum
-    note: Wireless microphone operation is prohibited in the 617–652 MHz and 663–698 MHz mobile service bands.
+    label: 600 MHz mobile service bands (licence-exempt microphone operation)
+    note: >-
+      ISED states that licence-exempt operation is prohibited in these bands after
+      the 600 MHz auction. The bulletin says existing licensed wireless microphones
+      could continue until mobile-service deployment, with at least three months'
+      notice to relocate. This rule does not model licence status or deployment;
+      the app marks the ranges restricted pending operator-specific verification.
     ranges_mhz:
       -   - 617
           - 652

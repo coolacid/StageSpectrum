@@ -2,13 +2,15 @@
 
 StageSpectrum helps live production teams coordinate wireless microphones and in-ear monitors, catch frequency conflicts, review regional restrictions, and monitor RF activity with receive-only SDRs.
 
+This is an early prototype. Assignments are entered manually; the app currently detects direct occupied-bandwidth overlaps but does not propose a conflict-free plan. Near-channel spacing and intermodulation checks are not implemented. Included regional data is an incomplete screening aid, not a complete assessment of legal frequency availability. Architecture decisions describe intended behavior, and planned work is tracked in [TODO](TODO.md).
+
 ## Build on Linux
 
 You need CMake 3.21 or newer, a C++20 compiler, Qt 6.4 or newer (Widgets), yaml-cpp, SQLite 3, and SoapySDR development files. For example, on Debian or Ubuntu, install the packages below (package availability and Qt versions depend on your distribution):
 
 ```sh
 sudo apt update
-sudo apt install build-essential cmake ninja-build python3 qt6-base-dev libyaml-cpp-dev libsqlite3-dev libsoapysdr-dev
+sudo apt install build-essential cmake ninja-build python3 qt6-base-dev libyaml-cpp-dev libsqlite3-dev libsoapysdr-dev dpkg-dev
 ```
 
 Configure and build from the repository root:
@@ -32,7 +34,7 @@ The installation includes both the catalog and regional data under `share/rf-coo
 
 ## Build packages
 
-The CMake install tree is packaged with CPack. The same script is used locally and by GitHub Actions; it configures a Release build, compiles it, and creates the selected package format:
+The shared Python script configures and builds a Release version of the app. On Linux it packages the CMake install tree with CPack; Windows and macOS use platform-specific steps to include runtime libraries. `scripts/package.sh` is a Linux/macOS shell wrapper for the script:
 
 ```sh
 ./scripts/package.sh DEB   # Debian or Ubuntu .deb
@@ -41,7 +43,7 @@ The CMake install tree is packaged with CPack. The same script is used locally a
 ./scripts/package.sh ZIP   # generic .zip install tree
 ```
 
-Packages are written to `build/package/packages/`. Choose the native format for the operating system where you run the script and install the matching development dependencies listed above. DEB and RPM packages record shared-library dependencies; SoapySDR hardware drivers remain separate system packages because users need different modules for different radios. The TGZ and ZIP archives contain the install tree but rely on the target system's Qt, yaml-cpp, SQLite, and SoapySDR runtime libraries.
+Packages are written to `build/package/packages/`. Choose the native format for the operating system where you run the script and install the matching development dependencies listed above. DEB packages also require `dpkg-dev`; RPM packages require `rpmbuild` (provided by `rpm-build` on CentOS Stream). DEB and RPM packages record shared-library dependencies; SoapySDR hardware drivers remain separate system packages because users need different modules for different radios. Generic TGZ and ZIP archives contain the install tree but rely on the target system's Qt, yaml-cpp, SQLite, and SoapySDR runtime libraries.
 
 Pushing a semantic version tag such as `v0.1.1` runs [the package workflow](.github/workflows/packages.yml). It builds DEB packages for Debian 12 and Ubuntu 24.04, and RPM packages for CentOS Stream 9, each on x86_64 and ARM64. It also builds a Windows x86_64 MinGW-w64/UCRT64 ZIP, plus macOS Intel and Apple Silicon archives. The Windows and macOS archives carry their Qt, yaml-cpp, SQLite, and SoapySDR runtime libraries. SoapySDR radio driver modules remain separate. The package and app versions follow the tag. Actions artifacts are available for 90 days, and the same files are attached to the GitHub release. ARM64 Linux packages can run on 64-bit Raspberry Pi OS installations when their system libraries are compatible; this does not produce 32-bit ARM packages.
 
@@ -64,4 +66,4 @@ These native archives are produced by the same Python packaging script as the Li
 - Show projects are SQLite files opened and saved through the File menu. Right-click an assignment to edit it, remove it, or tune the SDR monitor.
 - The band plan displays devices, sweep interference, and regional restrictions. The SDR monitor displays an FFT and waterfall; a sweep can use the selected SDR to survey active bands.
 
-See [data formats](docs/data-formats.md), [catalog research](docs/catalog-research-tracker.md), and [TODO](TODO.md) for details and outstanding work. The project license has not yet been selected; a license should be added before publishing if reuse is intended.
+See [data formats](docs/data-formats.md), [catalog research](docs/catalog-research-tracker.md), and [TODO](TODO.md) for details and outstanding work. Licensing remains provisional: [ADR 0007](docs/adr/0007-provisional-code-and-catalog-licenses.md) proposes AGPL-3.0-or-later for application code and CC BY-SA 4.0 for project-authored catalog data, pending review. No license files have been added; choose the licenses and add their notices before the first release.

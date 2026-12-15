@@ -13,7 +13,7 @@ Represent manufacturer tuning choices in this order:
 5. **Channel** — vendor channel code and frequency.
 6. **Optional paired path** — an A/B frequency where the manufacturer's plan defines paired paths for the same channel code.
 
-The assignment key should be the stable RF item ID plus frequency-band code, optional channel-set code, channel code (or a manually selected frequency for continuously tunable systems), and optional paired-path code. A physical receiver's tuner number belongs to the inventory/show assignment, not the catalog definition. Antenna diversity A/B is unrelated to paired frequency paths and must not be represented as a channel pair.
+The assignment key should be the stable RF item ID plus frequency-band code, optional channel-set code, channel code (or a manually selected frequency for continuously tunable systems), and optional paired-path code. A physical receiver's tuner number is deployment data, not part of the reusable catalog definition; schema v1 does not yet store it. Antenna diversity A/B is unrelated to paired frequency paths and must not be represented as a channel pair.
 
 ## Why this fits the examples
 
@@ -64,7 +64,7 @@ For a band without vendor groups, put `channels` directly under the band. For a 
               B: 494.125
 ```
 
-For a continuously tunable product, omit preset channels and record its tuning range, frequency step, and any disjoint ranges. Regional use restrictions belong at the narrowest supported scope: band, channel set, channel, or paired path.
+For a continuously tunable product, omit preset channels and record its tuning range, frequency step, and any disjoint ranges. Schema v1 does not support restrictions embedded in catalog entries or attached to individual bands, sets, channels, or paths. Government-sourced regional rules belong in `data/regions/`; retain manufacturer warnings in source notes and the research tracker, and do not turn them into legal restrictions without supporting government evidence.
 
 Catalogs may also include optional `channel_programming` instructions for the product's receiver, transmitter, and synchronization procedure. These are concise, user-facing steps, with a source link and an explicit sync direction. Supported directions are `receiver_to_transmitter`, `transmitter_to_receiver`, `either`, and `automatic`. Omit unknown steps rather than guessing; the app asks users to help complete entries that have no verified instructions or are incomplete.
 
@@ -88,7 +88,7 @@ The continuous-tuning shape is:
       step_khz: 25
 ```
 
-If the manufacturer explicitly documents compatibility across separate bands, use a shared `compatibility_id` on the related channel sets. Do not infer cross-band compatibility from matching group numbers alone.
+If the manufacturer explicitly documents compatibility across separate bands, use a shared `compatibility_id` on the related channel sets. Do not infer cross-band compatibility from matching group numbers alone. The app currently checks direct occupied-bandwidth overlap between assignments; it does not calculate near-channel spacing or intermodulation products.
 
 ## Version 1
 

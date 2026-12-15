@@ -1,6 +1,6 @@
-# RF Coordination
+# StageSpectrum
 
-RF Coordination is an early-stage desktop application for planning wireless microphone, instrument, and in-ear monitor assignments. It provides a band plan, overlap warnings, a receive-only SDR monitor and RF sweep. Catalog entries without a verified occupied bandwidth use a provisional 200 kHz default.
+StageSpectrum helps live production teams coordinate wireless microphones and in-ear monitors, catch frequency conflicts, review regional restrictions, and monitor RF activity with receive-only SDRs.
 
 ## Build on Linux
 
